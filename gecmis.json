@@ -1,6 +1,15 @@
 {
   "surumler": [
     {
+      "versionCode": 179,
+      "versionName": "5.18.27",
+      "tarih": "2026-11-29",
+      "notlar": {
+        "tr": "TGIF: TGIF API anahtarı girili cihazlarda bir TG'ye abonelik artık kısa yayın yerine TGIF'in API'siyle yapılıyor; TG seçerken çağrı işaretiniz TGIF'in son duyulanlar listesinde ve aktif TG sayfasında görünmüyor. Seçimin tuttuğu sunucudan okunarak denetleniyor. Anahtar yoksa ya da API reddederse eskisi gibi kısa yayın gönderilir (o TG'de biri konuşuyorsa hat boşalınca).",
+        "en": "TGIF: on devices with a TGIF API token, subscribing to a talkgroup now uses the TGIF API instead of a short transmission, so your callsign no longer shows up in TGIF Last Heard or Active Talkgroups when you select a TG. The selection is checked by reading it back from the server. Without a token, or if the API refuses, a short transmission is sent as before (after the channel is free if someone is talking)."
+      }
+    },
+    {
       "versionCode": 178,
       "versionName": "5.18.26",
       "tarih": "2026-11-29",

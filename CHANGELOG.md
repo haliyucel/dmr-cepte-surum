@@ -1,5 +1,13 @@
 # DMR Cepte — sürüm geçmişi / release history
 
+## 5.18.27 (179) — 2026-11-29
+
+TGIF: TGIF API anahtarı girili cihazlarda bir TG'ye abonelik artık kısa yayın yerine TGIF'in API'siyle yapılıyor; TG seçerken çağrı işaretiniz TGIF'in son duyulanlar listesinde ve aktif TG sayfasında görünmüyor. Seçimin tuttuğu sunucudan okunarak denetleniyor. Anahtar yoksa ya da API reddederse eskisi gibi kısa yayın gönderilir (o TG'de biri konuşuyorsa hat boşalınca).
+
+*English:*
+
+TGIF: on devices with a TGIF API token, subscribing to a talkgroup now uses the TGIF API instead of a short transmission, so your callsign no longer shows up in TGIF Last Heard or Active Talkgroups when you select a TG. The selection is checked by reading it back from the server. Without a token, or if the API refuses, a short transmission is sent as before (after the channel is free if someone is talking).
+
 ## 5.18.26 (178) — 2026-11-29
 
 Ses çözücü eklentisi yeni sürüme güncellendi; telefonda kurulu eklenti artık uygulama güncellenince kendiliğinden yenileniyor (bir sonraki açılışta etkin). Canlı altyazı: konuşanın dili kendiliğinden saptanıyor (konuşanın ülkesi, kimliği ya da çağrı işaretinden; uluslararası TG'lerde de), gereken dil paketi telefonda yoksa kendiliğinden indiriliyor ve TG değişince yeni TG'nin dili hemen denetleniyor. TGIF: aboneliği tazelemek için gönderilen kısa yayın artık o TG'de biri konuşurken gönderilmiyor, hat boşalınca gidiyor.
