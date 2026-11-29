@@ -1,6 +1,6 @@
 # DMR Cepte — Gizlilik Politikası
 
-**Son güncelleme:** 28 Kasım 2026 (sürüm 5.18.22)
+**Son güncelleme:** 29 Kasım 2026 (sürüm 5.18.26)
 **Geliştirici:** TA6HY — Hasan Ali YÜCEL
 **İletişim:** haliyucel@gmail.com
 **Lisans:** Ücretsiz kullanım, tüm hakları saklıdır (5.17.1'den itibaren; üçüncü taraf bileşenler kendi lisanslarına tabidir)
@@ -35,7 +35,7 @@ Uygulamayı kaldırdığınızda silinirler.
 | Sohbet geçmişi, sohbet anahtarı ve çağrı işareti–anahtar bağları | Sohbet için (§2.3). Gizli anahtar cihazdan çıkmaz, yedeğe de girmez |
 | Ses kayıtları (ses kaydını açtıysanız) | Duyulan çağrıları ve kendi yayınınızı sonra dinlemek için; seçtiğiniz günden sonra silinir |
 | Bağlantı günlüğü ve çökme kaydı (`last_crash.txt`) | Bir arıza olduğunda nedenini görebilmek için |
-| Ses çözücü eklentisi ve MD-380 firmware'i (onayınızla indirilir) | Telsiz sesini çözmek için |
+| Ses çözücü eklentisi ve MD-380 firmware'i (onayınızla indirilir; kurulu eklentinin yeni sürümü, uygulama güncellenince aynı adreslerden kendiliğinden iner) | Telsiz sesini çözmek için |
 
 Parolalar Android'in uygulamaya özel ayar deposunda tutulur ve yalnız ait oldukları
 ağa giriş için kullanılır; **geliştiriciye ya da üçüncü bir tarafa gönderilmez.**
@@ -168,7 +168,11 @@ Telsiz Ayarları'ndan açılır.
   kendi cihaz içi konuşma tanıma hizmetine (Android'in sistem hizmeti) verilir. Ses ve
   yazı telefondan çıkmaz, uygulama hiçbir sunucuya göndermez. Mikrofon kullanılmaz.
 - **Dil paketleri:** "Konuşma dili paketi indir" ile bir dil istediğinizde paketi
-  telefonun sistem hizmeti kendi sunucusundan (Google) indirir.
+  telefonun sistem hizmeti kendi sunucusundan (Google) indirir. 5.18.25'ten beri altyazı
+  açıkken gereken dilin paketi (konuşanın ya da seçili TG'nin dili) telefonda yoksa aynı
+  sistem hizmetine kendiliğinden indirtilir; sistem onay isteyebilir. Konuşanın dili
+  telefondaki rehber kaydından, kimlikten ya da çağrı işaretinden çıkarılır; bunun için
+  hiçbir yere bilgi gönderilmez.
 - **Çeviri ayrı bir uygulamada yapılır.** "DMR Cepte Çeviri" eklentisini kurarsanız,
   yazıya dökülen metin telefonun içinde bu eklentiye verilir ve Google ML Kit ile cihazda
   çevrilir. Metin internete gönderilmez. Eklenti Telsiz Ayarları'ndaki düğmeyle sürüm
@@ -267,7 +271,7 @@ Soru veya talepleriniz için: **haliyucel@gmail.com**
 
 # DMR Cepte — Privacy Policy (English)
 
-**Last updated:** 28 November 2026 (version 5.18.22)
+**Last updated:** 29 November 2026 (version 5.18.26)
 **Developer:** TA6HY — Hasan Ali YÜCEL · haliyucel@gmail.com
 **License:** Free to use, all rights reserved (from version 5.17.1; third-party components keep their own licenses)
 
@@ -289,7 +293,9 @@ fixed or last known location; call history, APRS messages and DMR SMS; your cont
 list (name, callsign, phone, e-mail, IDs); chat history, the chat key (the private key
 never leaves the device and is not included in backups) and callsign–key bindings; voice recordings if you enable
 recording (deleted after the number of days you choose); the connection log and
-`last_crash.txt`; the vocoder plugin and MD-380 firmware, downloaded with your consent.
+`last_crash.txt`; the vocoder plugin and MD-380 firmware, downloaded with your consent
+(a newer version of an installed plugin is downloaded automatically from the same addresses
+after an app update).
 Passwords are only used to log in to their own network and are **never sent to the
 developer or any third party**. Everything is removed when you uninstall the app.
 
@@ -426,7 +432,11 @@ with Android 13 or later.
   service). Audio and text stay on the phone; the app sends them to no server. The
   microphone is not used.
 - **Language packs:** when you request a language with "Download a speech language pack",
-  the phone's system service downloads it from its own servers (Google).
+  the phone's system service downloads it from its own servers (Google). Since 5.18.25,
+  while subtitles are on, the pack for the language needed (the speaker's or the selected
+  TG's) is requested from the same system service automatically if it is missing; the system
+  may ask you to confirm. The speaker's language is inferred from the contact record on the
+  phone, the ID or the callsign; nothing is sent anywhere for this.
 - **Translation runs in a separate app.** If you install the "DMR Cepte Translate" add-on,
   the recognised text is handed to it inside the phone and translated on the device with
   Google ML Kit. The text is not sent over the internet. The add-on can be downloaded from the
