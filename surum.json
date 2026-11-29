@@ -1,11 +1,11 @@
 {
-  "versionCode": 175,
-  "versionName": "5.18.23",
-  "apk": "DMRCepte-5.18.23.apk",
-  "sha256": "ab601d9aaaa4ade9706a0430b6a9c9abb6110487470cb72c29c0dd140cf210ec",
-  "boyut": 2660562,
+  "versionCode": 176,
+  "versionName": "5.18.24",
+  "apk": "DMRCepte-5.18.24.apk",
+  "sha256": "ba9fe61650979caab0bde8f572b32182a5eca0b836d4dad1f98cb9bb6ac1ef09",
+  "boyut": 2664658,
   "notlar": {
-    "tr": "APRS ağını yormamak için elle konum gönderimi en sık dakikada bir yapılabiliyor; erken basılırsa kaç saniye sonra yeniden gönderilebileceği yazıyor. #APRSThursday katılım mesajı art arda dokunuşla iki kez gitmiyor (en sık iki dakikada bir). Gönderim başarısız olursa hemen yeniden denenebilir. Acil durum (SOS) gönderimine sınır yok.",
-    "en": "To avoid flooding the APRS network, a position can be sent manually at most once a minute; pressing earlier shows how many seconds to wait. The #APRSThursday check-in message is no longer sent twice by a repeated tap (at most once every two minutes). If a send fails it can be retried at once. Emergency (SOS) sending is not limited."
+    "tr": "TGIF: uygulama güncellenince ya da zorla kapanınca TGIF eski oturumu yaklaşık bir dakika açık tutuyor ve yeni girişi reddediyor. Bu sırada artık yanıltıcı \"Sunucu ID'yi reddetti\" yerine eski oturumun kapanmasının beklendiği yazıyor ve bağlantı kendiliğinden kuruluyor; ret uzun sürerse aynı kimlikle başka bir cihazın bağlı olabileceği söyleniyor. TGIF ayarlarındaki \"Test et\", TGIF bağlıyken artık yanlış \"ID tanınmıyor\" uyarısı vermiyor; bağlantının çalıştığını yazıyor.",
+    "en": "TGIF: after an app update or a forced close, TGIF keeps the old session open for about a minute and rejects the new login. Instead of the misleading \"Server rejected the ID\", the app now says it is waiting for the old session to close and reconnects by itself; if the rejection lasts long, it says another device may be using the same ID. \"Test\" in the TGIF settings no longer shows a false \"ID not recognized\" warning while TGIF is connected; it reports that the connection works."
   }
 }

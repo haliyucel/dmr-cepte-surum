@@ -1,5 +1,13 @@
 # DMR Cepte — sürüm geçmişi / release history
 
+## 5.18.24 (176) — 2026-11-29
+
+TGIF: uygulama güncellenince ya da zorla kapanınca TGIF eski oturumu yaklaşık bir dakika açık tutuyor ve yeni girişi reddediyor. Bu sırada artık yanıltıcı "Sunucu ID'yi reddetti" yerine eski oturumun kapanmasının beklendiği yazıyor ve bağlantı kendiliğinden kuruluyor; ret uzun sürerse aynı kimlikle başka bir cihazın bağlı olabileceği söyleniyor. TGIF ayarlarındaki "Test et", TGIF bağlıyken artık yanlış "ID tanınmıyor" uyarısı vermiyor; bağlantının çalıştığını yazıyor.
+
+*English:*
+
+TGIF: after an app update or a forced close, TGIF keeps the old session open for about a minute and rejects the new login. Instead of the misleading "Server rejected the ID", the app now says it is waiting for the old session to close and reconnects by itself; if the rejection lasts long, it says another device may be using the same ID. "Test" in the TGIF settings no longer shows a false "ID not recognized" warning while TGIF is connected; it reports that the connection works.
+
 ## 5.18.23 (175) — 2026-11-29
 
 APRS ağını yormamak için elle konum gönderimi en sık dakikada bir yapılabiliyor; erken basılırsa kaç saniye sonra yeniden gönderilebileceği yazıyor. #APRSThursday katılım mesajı art arda dokunuşla iki kez gitmiyor (en sık iki dakikada bir). Gönderim başarısız olursa hemen yeniden denenebilir. Acil durum (SOS) gönderimine sınır yok.
