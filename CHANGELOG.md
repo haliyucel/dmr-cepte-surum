@@ -1,5 +1,13 @@
 # DMR Cepte — sürüm geçmişi / release history
 
+## 5.18.28 (180) — 2026-11-29
+
+Mikrofon Testi: ana menüde yeni ekran. Yayındaki gibi konuşun; sesiniz ölçülür ve "En ideal ayarı uygula" ile bütün ağların mikrofon seviyesi kendiliğinden ayarlanır, sesiniz fazla gür ya da kısık gitmez. Test açıkken PTT'ye basılsa da yayına çıkılmaz; test sesi cihazdan çıkmaz ve kaydedilmez. Bağlantı günlüğü artık gönderilen sesin seviyesini de gösteriyor.
+
+*English:*
+
+Microphone Test: new screen in the main menu. Talk as you would on air; your voice is measured and "Apply the ideal setting" sets the microphone level of every network automatically, so your audio goes out neither too loud nor too quiet. Pressing PTT during the test does not transmit; the test audio never leaves the device and is not stored. The connection log now also shows the level of the audio you transmit.
+
 ## 5.18.27 (179) — 2026-11-29
 
 TGIF: TGIF API anahtarı girili cihazlarda bir TG'ye abonelik artık kısa yayın yerine TGIF'in API'siyle yapılıyor; TG seçerken çağrı işaretiniz TGIF'in son duyulanlar listesinde ve aktif TG sayfasında görünmüyor. Seçimin tuttuğu sunucudan okunarak denetleniyor. Anahtar yoksa ya da API reddederse eskisi gibi kısa yayın gönderilir (o TG'de biri konuşuyorsa hat boşalınca).

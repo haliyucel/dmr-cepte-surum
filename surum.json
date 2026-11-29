@@ -1,11 +1,11 @@
 {
-  "versionCode": 179,
-  "versionName": "5.18.27",
-  "apk": "DMRCepte-5.18.27.apk",
-  "sha256": "a7a0652a2edfef52ec2eefe58d8c719a1232b310fee8b585b881ec74d74c13c3",
-  "boyut": 2672850,
+  "versionCode": 180,
+  "versionName": "5.18.28",
+  "apk": "DMRCepte-5.18.28.apk",
+  "sha256": "2598bbc54bfb36076242f740df835497654d2bb43ab38e543787ca03b9150f47",
+  "boyut": 2689303,
   "notlar": {
-    "tr": "TGIF: TGIF API anahtarı girili cihazlarda bir TG'ye abonelik artık kısa yayın yerine TGIF'in API'siyle yapılıyor; TG seçerken çağrı işaretiniz TGIF'in son duyulanlar listesinde ve aktif TG sayfasında görünmüyor. Seçimin tuttuğu sunucudan okunarak denetleniyor. Anahtar yoksa ya da API reddederse eskisi gibi kısa yayın gönderilir (o TG'de biri konuşuyorsa hat boşalınca).",
-    "en": "TGIF: on devices with a TGIF API token, subscribing to a talkgroup now uses the TGIF API instead of a short transmission, so your callsign no longer shows up in TGIF Last Heard or Active Talkgroups when you select a TG. The selection is checked by reading it back from the server. Without a token, or if the API refuses, a short transmission is sent as before (after the channel is free if someone is talking)."
+    "tr": "Mikrofon Testi: ana menüde yeni ekran. Yayındaki gibi konuşun; sesiniz ölçülür ve \"En ideal ayarı uygula\" ile bütün ağların mikrofon seviyesi kendiliğinden ayarlanır, sesiniz fazla gür ya da kısık gitmez. Test açıkken PTT'ye basılsa da yayına çıkılmaz; test sesi cihazdan çıkmaz ve kaydedilmez. Bağlantı günlüğü artık gönderilen sesin seviyesini de gösteriyor.",
+    "en": "Microphone Test: new screen in the main menu. Talk as you would on air; your voice is measured and \"Apply the ideal setting\" sets the microphone level of every network automatically, so your audio goes out neither too loud nor too quiet. Pressing PTT during the test does not transmit; the test audio never leaves the device and is not stored. The connection log now also shows the level of the audio you transmit."
   }
 }
