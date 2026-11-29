@@ -1,5 +1,13 @@
 # DMR Cepte — sürüm geçmişi / release history
 
+## 5.18.26 (178) — 2026-11-29
+
+Ses çözücü eklentisi yeni sürüme güncellendi; telefonda kurulu eklenti artık uygulama güncellenince kendiliğinden yenileniyor (bir sonraki açılışta etkin). Canlı altyazı: konuşanın dili kendiliğinden saptanıyor (konuşanın ülkesi, kimliği ya da çağrı işaretinden; uluslararası TG'lerde de), gereken dil paketi telefonda yoksa kendiliğinden indiriliyor ve TG değişince yeni TG'nin dili hemen denetleniyor. TGIF: aboneliği tazelemek için gönderilen kısa yayın artık o TG'de biri konuşurken gönderilmiyor, hat boşalınca gidiyor.
+
+*English:*
+
+The vocoder plugin is updated to a new version; an installed plugin now updates itself after an app update (active from the next start). Live subtitles: the speaker's language is detected automatically (from the speaker's country, ID or callsign; also on international TGs), a missing language pack is downloaded automatically, and when the TG changes the new TG's language is checked right away. TGIF: the short transmission that refreshes the subscription is no longer sent while someone is talking on that TG; it waits until the channel is free.
+
 ## 5.18.24 (176) — 2026-11-29
 
 TGIF: uygulama güncellenince ya da zorla kapanınca TGIF eski oturumu yaklaşık bir dakika açık tutuyor ve yeni girişi reddediyor. Bu sırada artık yanıltıcı "Sunucu ID'yi reddetti" yerine eski oturumun kapanmasının beklendiği yazıyor ve bağlantı kendiliğinden kuruluyor; ret uzun sürerse aynı kimlikle başka bir cihazın bağlı olabileceği söyleniyor. TGIF ayarlarındaki "Test et", TGIF bağlıyken artık yanlış "ID tanınmıyor" uyarısı vermiyor; bağlantının çalıştığını yazıyor.
