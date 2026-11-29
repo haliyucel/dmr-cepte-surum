@@ -1,6 +1,15 @@
 {
   "surumler": [
     {
+      "versionCode": 175,
+      "versionName": "5.18.23",
+      "tarih": "2026-11-29",
+      "notlar": {
+        "tr": "APRS ağını yormamak için elle konum gönderimi en sık dakikada bir yapılabiliyor; erken basılırsa kaç saniye sonra yeniden gönderilebileceği yazıyor. #APRSThursday katılım mesajı art arda dokunuşla iki kez gitmiyor (en sık iki dakikada bir). Gönderim başarısız olursa hemen yeniden denenebilir. Acil durum (SOS) gönderimine sınır yok.",
+        "en": "To avoid flooding the APRS network, a position can be sent manually at most once a minute; pressing earlier shows how many seconds to wait. The #APRSThursday check-in message is no longer sent twice by a repeated tap (at most once every two minutes). If a send fails it can be retried at once. Emergency (SOS) sending is not limited."
+      }
+    },
+    {
       "versionCode": 174,
       "versionName": "5.18.22",
       "tarih": "2026-11-28",

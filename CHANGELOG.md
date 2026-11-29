@@ -1,5 +1,13 @@
 # DMR Cepte — sürüm geçmişi / release history
 
+## 5.18.23 (175) — 2026-11-29
+
+APRS ağını yormamak için elle konum gönderimi en sık dakikada bir yapılabiliyor; erken basılırsa kaç saniye sonra yeniden gönderilebileceği yazıyor. #APRSThursday katılım mesajı art arda dokunuşla iki kez gitmiyor (en sık iki dakikada bir). Gönderim başarısız olursa hemen yeniden denenebilir. Acil durum (SOS) gönderimine sınır yok.
+
+*English:*
+
+To avoid flooding the APRS network, a position can be sent manually at most once a minute; pressing earlier shows how many seconds to wait. The #APRSThursday check-in message is no longer sent twice by a repeated tap (at most once every two minutes). If a send fails it can be retried at once. Emergency (SOS) sending is not limited.
+
 ## 5.18.22 (174) — 2026-11-28
 
 Geliştiricinin engel listesi artık saatte bir okunur; izinsiz kullanım engeli yayın beklemeden en geç yaklaşık bir saatte işler. Bu okumada cihazdan veri gönderilmez, yalnız özetler okunur. Kullanım bildirimi: izin penceresi, kararın Telsiz Ayarları’ndaki “Kullanım bildirimi gönder” anahtarından istediğiniz an değiştirilebileceğini söylüyor; “Hayır” denince nereden açılacağı kısa bir notla gösteriliyor. Gizlilik politikası güncellendi.
