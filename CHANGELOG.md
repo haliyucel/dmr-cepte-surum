@@ -1,5 +1,13 @@
 # DMR Cepte — sürüm geçmişi / release history
 
+## 5.18.29 (181) — 2026-11-30
+
+Güncelleme düzeltmesi: kurulum başladıktan sonra ikinci bir kurulum açılmıyor ve önceki kurulum onay beklerken yenisi başlatılmıyor. Bazı telsizlerde onayı geç gelen eski bir kurulumun yeni sürümün üstüne kurulup sürümü geri düşürmesi böylece önlendi. Sürüm yine de düşerse uygulama bunu fark eder ve güncellemeyi hemen yeniden önerir.
+
+*English:*
+
+Update fix: once an installation has started, a second one is no longer opened, and no new installation starts while a previous one is still waiting for approval. On some radios an older installation that was approved late could install over the newer version and roll it back; this is now prevented. If the version still drops, the app notices and offers the update again right away.
+
 ## 5.18.28 (180) — 2026-11-29
 
 Mikrofon Testi: ana menüde yeni ekran. Yayındaki gibi konuşun; sesiniz ölçülür ve "En ideal ayarı uygula" ile bütün ağların mikrofon seviyesi kendiliğinden ayarlanır, sesiniz fazla gür ya da kısık gitmez. Test açıkken PTT'ye basılsa da yayına çıkılmaz; test sesi cihazdan çıkmaz ve kaydedilmez. Bağlantı günlüğü artık gönderilen sesin seviyesini de gösteriyor.
