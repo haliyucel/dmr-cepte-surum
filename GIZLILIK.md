@@ -1,6 +1,6 @@
 # DMR Cepte — Gizlilik Politikası
 
-**Son güncelleme:** 29 Kasım 2026 (sürüm 5.18.27)
+**Son güncelleme:** 29 Kasım 2026 (sürüm 5.18.28)
 **Geliştirici:** TA6HY — Hasan Ali YÜCEL
 **İletişim:** haliyucel@gmail.com
 **Lisans:** Ücretsiz kullanım, tüm hakları saklıdır (5.17.1'den itibaren; üçüncü taraf bileşenler kendi lisanslarına tabidir)
@@ -208,7 +208,7 @@ sunucusu açabilir (8080 portu).
 
 | İzin | Niçin |
 |---|---|
-| Mikrofon (`RECORD_AUDIO`) | Konuşmanız (PTT) için. Ses yalnızca siz PTT'ye bastığınızda alınır ve yalnızca seçtiğiniz telsiz ağına gider; ses kaydını açmadıysanız kaydedilmez. |
+| Mikrofon (`RECORD_AUDIO`) | Konuşmanız (PTT) için. Ses yalnızca siz PTT'ye bastığınızda alınır ve yalnızca seçtiğiniz telsiz ağına gider; ses kaydını açmadıysanız kaydedilmez. 5.18.28'den beri Mikrofon Testi'nde ölçümü siz başlattığınızda da alınır: o ses yalnızca cihazda ölçülür, hiçbir yere gönderilmez ve kaydedilmez. |
 | Konum (`ACCESS_FINE/COARSE_LOCATION`) | APRS konum bildirimi, DMR ağlarındaki cihaz kaydı, yer adı, hava durumu ve acil durum konumu için. İsteğe bağlıdır. |
 | İnternet, ağ durumu ve ağ değiştirme | Telsiz ağlarına bağlanmak ve bağlantıyı Wi-Fi'ye sabitlemek için. |
 | Ön plan servisi (mikrofon, medya), uyanık kalma, pil optimizasyonundan muafiyet | Ekran kapalıyken de bağlantının ve sesin sürmesi için. |
@@ -271,7 +271,7 @@ Soru veya talepleriniz için: **haliyucel@gmail.com**
 
 # DMR Cepte — Privacy Policy (English)
 
-**Last updated:** 29 November 2026 (version 5.18.27)
+**Last updated:** 29 November 2026 (version 5.18.28)
 **Developer:** TA6HY — Hasan Ali YÜCEL · haliyucel@gmail.com
 **License:** Free to use, all rights reserved (from version 5.17.1; third-party components keep their own licenses)
 
@@ -465,7 +465,9 @@ choose, encrypted with a backup password you set, so only keep the panel open on
 ## Permissions
 
 Microphone — only while you press PTT, sent only to the radio network you selected,
-recorded only if you enable voice recording. Location — for APRS position, the device
+recorded only if you enable voice recording; since 5.18.28 also while you run a measurement
+in Microphone Test, where the audio is only measured on the device, never sent anywhere and
+never stored. Location — for APRS position, the device
 record on DMR networks, place name, weather and the emergency position; optional.
 Internet, network state and network change — to connect to radio networks and keep the
 connection on Wi-Fi. Foreground service (microphone, media), wake lock and battery
