@@ -1,6 +1,6 @@
 # DMR Cepte — Gizlilik Politikası
 
-**Son güncelleme:** 29 Kasım 2026 (sürüm 5.18.26)
+**Son güncelleme:** 29 Kasım 2026 (sürüm 5.18.27)
 **Geliştirici:** TA6HY — Hasan Ali YÜCEL
 **İletişim:** haliyucel@gmail.com
 **Lisans:** Ücretsiz kullanım, tüm hakları saklıdır (5.17.1'den itibaren; üçüncü taraf bileşenler kendi lisanslarına tabidir)
@@ -84,7 +84,7 @@ bir APRS acil durum konumu gönderir. Konum anahtarı kapalıysa konum gönderil
 | Sunucu | Gönderilen | Neden |
 |---|---|---|
 | `api.brandmeister.network` | Hotspot kimliğiniz ve API anahtarınız (girdiyseniz) | Statik grupları okumak/değiştirmek, Canlı ekranı |
-| `api.tgif.network` | TGIF hotspot kimliğiniz ve TGIF statik TG API anahtarınız (girdiyseniz) | TGIF statik gruplarını okumak (açılışta ve ayar ekranı açılınca bir kez) ve siz isteyince değiştirmek |
+| `api.tgif.network` | TGIF hotspot kimliğiniz ve TGIF statik TG API anahtarınız (girdiyseniz); TGIF'te seçtiğiniz TG numarası | TGIF statik gruplarını okumak (açılışta ve ayar ekranı açılınca bir kez) ve siz isteyince değiştirmek; 5.18.27'den beri anahtar girdiyseniz seçtiğiniz TGIF TG'sine kısa yayın yerine bu adresten abone olmak (seçince ve dinlerken 9 dakikada bir) |
 | `auth.dstargateway.org` | Çağrı işaretiniz (şifre gitmez) | D-STAR REF reflektörüne (DPlus) bağlanırken kimlik doğrulaması (en çok 30 dakikada bir) |
 | M17 reflektörleri | (açtıysanız) M17 metniniz ve konumunuz (tam konum kapalıyken ~1 km'ye yuvarlı) | Her M17 yayınınızla birlikte; reflektördeki herkes görür |
 | `radioid.net`, `database.radioid.net` | Sorguladığınız çağrı işareti ya da DMR ID | Rehber: kimin konuştuğunu ada çevirmek |
@@ -271,7 +271,7 @@ Soru veya talepleriniz için: **haliyucel@gmail.com**
 
 # DMR Cepte — Privacy Policy (English)
 
-**Last updated:** 29 November 2026 (version 5.18.26)
+**Last updated:** 29 November 2026 (version 5.18.27)
 **Developer:** TA6HY — Hasan Ali YÜCEL · haliyucel@gmail.com
 **License:** Free to use, all rights reserved (from version 5.17.1; third-party components keep their own licenses)
 
@@ -350,7 +350,9 @@ the app (the developer and version entry at the bottom of the menu > Privacy pol
 `api.brandmeister.network` receives your hotspot ID and API key (if entered), for static
 groups and the Live screen. `api.tgif.network` receives your TGIF hotspot ID and TGIF Static TG
 API token (if entered), to read your TGIF static talkgroups (once at startup and when the
-settings screen opens) and to change them when you ask. `auth.dstargateway.org` receives your
+settings screen opens) and to change them when you ask; since 5.18.27, if you entered the
+token, it also receives the TGIF TG you select, to subscribe to it instead of sending a short
+transmission (when you select it and every 9 minutes while you listen). `auth.dstargateway.org` receives your
 callsign (no password) when you connect to a D-STAR REF reflector (DPlus), at most every 30 minutes.
 M17 reflectors receive (if you enable them) your M17 text and your location (rounded to ~1 km unless
 exact location is on) with every M17 transmission; everyone on the reflector can see them.
