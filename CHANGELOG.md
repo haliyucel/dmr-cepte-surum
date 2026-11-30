@@ -1,5 +1,13 @@
 # DMR Cepte — sürüm geçmişi / release history
 
+## 5.18.30 (182) — 2026-11-30
+
+İsimsiz kullanım sayımı: uygulama günde en çok bir kez kimlik taşımayan bir sayım gönderir. Giden yalnızca uygulama sürümü, Android sürümü ve "bu ayın / bu cihazın ilk sayımı mı" işaretleridir; çağrı işareti, DMR ID, numara ya da konum gitmez. Böylece kaç cihazın uygulamayı kullandığı ve sürüm dağılımı görülebilir. İzinli kullanım bildirimi değişmedi. Gizlilik politikası güncellendi (2.6).
+
+*English:*
+
+Anonymous usage count: at most once a day the app sends a count that carries no identity. Only the app version, the Android version and "first count this month / of this device" flags are sent; no callsign, DMR ID, number or location. This shows how many devices use the app and which versions run. The consent-based usage report is unchanged. Privacy policy updated.
+
 ## 5.18.29 (181) — 2026-11-30
 
 Güncelleme düzeltmesi: kurulum başladıktan sonra ikinci bir kurulum açılmıyor ve önceki kurulum onay beklerken yenisi başlatılmıyor. Bazı telsizlerde onayı geç gelen eski bir kurulumun yeni sürümün üstüne kurulup sürümü geri düşürmesi böylece önlendi. Sürüm yine de düşerse uygulama bunu fark eder ve güncellemeyi hemen yeniden önerir.

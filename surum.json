@@ -1,11 +1,11 @@
 {
-  "versionCode": 181,
-  "versionName": "5.18.29",
-  "apk": "DMRCepte-5.18.29.apk",
-  "sha256": "1cf7867076a2ef337f6b396dcc912e0f04f58faa8afe5d2f76abd72cb59f2232",
+  "versionCode": 182,
+  "versionName": "5.18.30",
+  "apk": "DMRCepte-5.18.30.apk",
+  "sha256": "ea7b20b68819e1e05a815fff55f36100d6d7444deb036dfec1e633320bd3fe66",
   "boyut": 2693399,
   "notlar": {
-    "tr": "Güncelleme düzeltmesi: kurulum başladıktan sonra ikinci bir kurulum açılmıyor ve önceki kurulum onay beklerken yenisi başlatılmıyor. Bazı telsizlerde onayı geç gelen eski bir kurulumun yeni sürümün üstüne kurulup sürümü geri düşürmesi böylece önlendi. Sürüm yine de düşerse uygulama bunu fark eder ve güncellemeyi hemen yeniden önerir.",
-    "en": "Update fix: once an installation has started, a second one is no longer opened, and no new installation starts while a previous one is still waiting for approval. On some radios an older installation that was approved late could install over the newer version and roll it back; this is now prevented. If the version still drops, the app notices and offers the update again right away."
+    "tr": "İsimsiz kullanım sayımı: uygulama günde en çok bir kez kimlik taşımayan bir sayım gönderir. Giden yalnızca uygulama sürümü, Android sürümü ve \"bu ayın / bu cihazın ilk sayımı mı\" işaretleridir; çağrı işareti, DMR ID, numara ya da konum gitmez. Böylece kaç cihazın uygulamayı kullandığı ve sürüm dağılımı görülebilir. İzinli kullanım bildirimi değişmedi. Gizlilik politikası güncellendi (2.6).",
+    "en": "Anonymous usage count: at most once a day the app sends a count that carries no identity. Only the app version, the Android version and \"first count this month / of this device\" flags are sent; no callsign, DMR ID, number or location. This shows how many devices use the app and which versions run. The consent-based usage report is unchanged. Privacy policy updated."
   }
 }
