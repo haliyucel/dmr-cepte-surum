@@ -1,6 +1,6 @@
 # DMR Cepte — Gizlilik Politikası
 
-**Son güncelleme:** 29 Kasım 2026 (sürüm 5.18.28)
+**Son güncelleme:** 30 Kasım 2026 (sürüm 5.18.30)
 **Geliştirici:** TA6HY — Hasan Ali YÜCEL
 **İletişim:** haliyucel@gmail.com
 **Lisans:** Ücretsiz kullanım, tüm hakları saklıdır (5.17.1'den itibaren; üçüncü taraf bileşenler kendi lisanslarına tabidir)
@@ -9,9 +9,10 @@
 
 ## Özet
 
-DMR Cepte bir **amatör telsiz** uygulamasıdır. Uygulamada reklam, analitik ya da
-izleme servisi **yoktur**. Geliştiriciye **kendiliğinden hiçbir veri gitmez**;
-yalnız **sizin onayınızla** üç şey gider: cihaz raporu ve resmî olmayan kopya bildirimi
+DMR Cepte bir **amatör telsiz** uygulamasıdır. Uygulamada reklam ya da üçüncü taraf
+analitik veya izleme servisi **yoktur**. Geliştiriciye kendiliğinden giden tek şey
+**kimlik taşımayan** günlük bir kullanım sayımıdır (§2.6). Bunun dışında yalnız
+**sizin onayınızla** üç şey gider: cihaz raporu ve resmî olmayan kopya bildirimi
 (e-postayla) ve kullanım bildirimi (geliştiricinin Google E-Tablosuna; §2.4).
 
 Uygulamanın bağlandığı yerler amatör telsiz ağlarının sunucuları, sohbet röleleri
@@ -187,6 +188,23 @@ Telsiz Ayarları'ndan açılır.
   Altyazıyı kapatınca tanıma da durur. Altyazı metni kaydedilmez; uygulama çalıştığı
   sürece yalnız son birkaç konuşma bellekte tutulur.
 
+### 2.6 İsimsiz kullanım sayımı (5.18.30'dan beri)
+
+Kaç cihazın uygulamayı kullandığını ve hangi sürümlerin çalıştığını görmek için uygulama
+günde en çok bir kez geliştiricinin Google E-Tablosuna (Google Apps Script,
+`script.google.com`) **kimlik taşımayan** bir sayım gönderir. Giden yalnızca: uygulama
+sürümü, Android sürümü ve iki evet/hayır işareti ("bu ayın ilk sayımı mı", "bu cihazın
+ilk sayımı mı"). **Gitmeyen:** çağrı işareti, DMR ID, kurulum numarası, cihaz modeli,
+konum, tarih ya da başka bir tanımlayıcı. Sunucuda tek tek istek kaydı tutulmaz; yalnız
+gün, ay ve toplam sayaçları (sürüm ve Android sürümüne göre) bir artar. Cihazınızda
+yalnız en son sayıldığı gün ve ay ile daha önce sayılıp sayılmadığı tutulur; bunlar da
+kimlik değildir. Gönderilen bilgi hiçbir kişiyle ya da cihazla ilişkilendirilemez; bu
+yüzden ayrı bir izin sorulmaz ve kapatma anahtarı yoktur. İsteği alan Google sunucusu,
+her sunucu gibi IP adresini görür; tablo betiği bunu göremez, geliştirici de saklamaz.
+Bu sayım 2.4'teki izinli kullanım bildiriminden ayrıdır ve onu değiştirmez; izin
+verdiyseniz kullanım bildirimi eskisi gibi ayrıca gider. Geliştirici kullanım bildirimini
+kapatırsa (denetim dosyasında adres yoksa) sayım da gitmez.
+
 ---
 
 ## 3. Telsiz içi web paneli
@@ -254,6 +272,8 @@ Soru veya talepleriniz için: **haliyucel@gmail.com**
   uygulamanın cihazınızda düzgün çalışması, hataların giderilmesi, sürüm desteği,
   değiştirilmiş kopyaların ve izinsiz kullanımın fark edilip durdurulması. Rızanızı istediğiniz
   an geri alabilir, daha önce gönderilenlerin silinmesini isteyebilirsiniz.
+- **İsimsiz sayım (2.6):** hiçbir kişiyle ya da cihazla ilişkilendirilemeyen sayaçlardan ibarettir;
+  kişisel veri içermez, bu yüzden rızaya dayanmaz.
 - **Yurt dışına aktarım:** Cihaz raporu ve kopya bildirimi Web3Forms üzerinden e-posta olarak
   gelir; kullanım bildirimi Google'ın (Google E-Tablolar) sunucularında tutulur. Web3Forms'un,
   e-posta sağlayıcısının ve Google'ın sunucuları yurt dışında olabilir. Bu aktarım da açık
@@ -271,15 +291,16 @@ Soru veya talepleriniz için: **haliyucel@gmail.com**
 
 # DMR Cepte — Privacy Policy (English)
 
-**Last updated:** 29 November 2026 (version 5.18.28)
+**Last updated:** 30 November 2026 (version 5.18.30)
 **Developer:** TA6HY — Hasan Ali YÜCEL · haliyucel@gmail.com
 **License:** Free to use, all rights reserved (from version 5.17.1; third-party components keep their own licenses)
 
 ## Summary
 
-DMR Cepte is an **amateur radio** application. There are no ads, no analytics and no
-tracking services. **Nothing is sent to the developer automatically**; only **with your
-consent** three things reach the developer: the device report and the unofficial copy notice
+DMR Cepte is an **amateur radio** application. There are no ads and no third-party
+analytics or tracking services. The only thing sent to the developer automatically is an
+**anonymous** daily usage count that carries no identity (see "Anonymous usage count").
+Apart from that, only **with your consent** three things reach the developer: the device report and the unofficial copy notice
 (by e-mail) and the usage report (to the developer's Google spreadsheet; see "Sent to the
 developer"). The app contacts amateur radio
 network servers, chat relays and a few public services, each listed below.
@@ -424,6 +445,23 @@ the developer; Web3Forms does not belong to the developer.
   Google does not belong to the developer. A record not seen for 12 months is deleted
   automatically; the record of a blocked installation stays while the block lasts.
 
+## Anonymous usage count (since 5.18.30)
+
+To see how many devices use the app and which versions run, the app sends an **identity-free**
+count to the developer's Google spreadsheet (Google Apps Script, `script.google.com`) at most
+once a day. Only this is sent: the app version, the Android version and two yes/no flags
+("first count this month?", "first count of this device?"). **Not sent:** callsign, DMR ID,
+installation number, device model, location, date or any other identifier. No individual
+request is stored; only day, month and total counters (per version and Android version) go up
+by one. Your device keeps only the last day and month it was counted and whether it has been
+counted before; these are not identifiers either. What is sent cannot be linked to any person
+or device, so no separate consent is asked and there is no off switch. The Google server that
+receives the request sees the IP address, as every server does; the spreadsheet script cannot
+see it and the developer does not store it. This count is separate from the consent-based usage
+report and does not change it; if you consented, the usage report is still sent as before. If
+the developer turns the usage report off (no address in the control file), the count is not
+sent either.
+
 ## Live subtitles and the translation add-on (optional, 5.18.18)
 
 Live subtitles are off by default and can only be turned on in Radio Settings on phones
@@ -503,6 +541,8 @@ of any of them at the contact address.
   Purpose: making the app work on your device, fixing bugs, version support, and spotting and
   stopping modified copies and unauthorised use. You can withdraw consent at any time and ask
   for earlier data to be deleted.
+- **Anonymous count:** only counters that cannot be linked to any person or device; it contains
+  no personal data and therefore does not rest on consent.
 - **Transfer abroad:** the device report and the copy notice reach the developer by e-mail
   through Web3Forms; the usage report is stored on Google's (Google Sheets) servers. The servers
   of Web3Forms, of the e-mail provider and of Google may be outside Türkiye and the EU. This
