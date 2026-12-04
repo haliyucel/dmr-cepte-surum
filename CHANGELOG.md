@@ -1,5 +1,13 @@
 # DMR Cepte — sürüm geçmişi / release history
 
+## 5.18.31 (183) — 2026-12-05
+
+Son Depremler: saatler artık cihazınızın saatine göre gösteriliyor (önceden UTC görünüyordu; Türkiye'de 3 saat geri). Her depremin size uzaklığı da yazıyor, örneğin "245 km uzakta". Uzaklık cihazda hesaplanır, konumunuz hiçbir yere gönderilmez; konum kapalıysa uzaklık gösterilmez.
+
+*English:*
+
+Recent Earthquakes: times are now shown in your device's time zone (they were shown in UTC). Each earthquake also shows its distance from you, for example "245 km away". The distance is calculated on the device and your location is not sent anywhere; with location turned off no distance is shown.
+
 ## 5.18.30 (182) — 2026-11-30
 
 İsimsiz kullanım sayımı: uygulama günde en çok bir kez kimlik taşımayan bir sayım gönderir. Giden yalnızca uygulama sürümü, Android sürümü ve "bu ayın / bu cihazın ilk sayımı mı" işaretleridir; çağrı işareti, DMR ID, numara ya da konum gitmez. Böylece kaç cihazın uygulamayı kullandığı ve sürüm dağılımı görülebilir. İzinli kullanım bildirimi değişmedi. Gizlilik politikası güncellendi (2.6).

@@ -1,6 +1,15 @@
 {
   "surumler": [
     {
+      "versionCode": 183,
+      "versionName": "5.18.31",
+      "tarih": "2026-12-05",
+      "notlar": {
+        "tr": "Son Depremler: saatler artık cihazınızın saatine göre gösteriliyor (önceden UTC görünüyordu; Türkiye'de 3 saat geri). Her depremin size uzaklığı da yazıyor, örneğin \"245 km uzakta\". Uzaklık cihazda hesaplanır, konumunuz hiçbir yere gönderilmez; konum kapalıysa uzaklık gösterilmez.",
+        "en": "Recent Earthquakes: times are now shown in your device's time zone (they were shown in UTC). Each earthquake also shows its distance from you, for example \"245 km away\". The distance is calculated on the device and your location is not sent anywhere; with location turned off no distance is shown."
+      }
+    },
+    {
       "versionCode": 182,
       "versionName": "5.18.30",
       "tarih": "2026-11-30",
