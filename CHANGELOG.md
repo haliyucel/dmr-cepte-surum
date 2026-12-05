@@ -1,5 +1,13 @@
 # DMR Cepte — sürüm geçmişi / release history
 
+## 5.18.34 (186) — 2026-12-05
+
+Ses Çözücü artık ana menüde (Mikrofon Testi'nin altında). Önceki sürümün ses çözücü iyileştirmeleri de bu sürümde: tonlar ve zayıf sinyal gerçek telsizlere daha yakın, uğultu azaldı.
+
+*English:*
+
+Vocoder is now in the main menu (below Microphone Test). Also includes the previous version's voice decoder improvements: tones and weak-signal behaviour closer to real radios, less hum.
+
 ## 5.18.33 (185) — 2026-12-05
 
 Ses çözücü güncellendi: tonlar ve zayıf sinyaldeki davranış gerçek telsizlere daha yakın, alçak frekans uğultusu azaldı; kurulu ses çözücü kendiliğinden güncellenir. Bazı yeni telefonlarda kullanılamayan, daha gerçekçi DMR ses çözücüsü artık yeniden denenebiliyor (Menü → Ses Çözücü).

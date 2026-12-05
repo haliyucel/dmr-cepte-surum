@@ -1,6 +1,15 @@
 {
   "surumler": [
     {
+      "versionCode": 186,
+      "versionName": "5.18.34",
+      "tarih": "2026-12-05",
+      "notlar": {
+        "tr": "Ses Çözücü artık ana menüde (Mikrofon Testi'nin altında). Önceki sürümün ses çözücü iyileştirmeleri de bu sürümde: tonlar ve zayıf sinyal gerçek telsizlere daha yakın, uğultu azaldı.",
+        "en": "Vocoder is now in the main menu (below Microphone Test). Also includes the previous version's voice decoder improvements: tones and weak-signal behaviour closer to real radios, less hum."
+      }
+    },
+    {
       "versionCode": 185,
       "versionName": "5.18.33",
       "tarih": "2026-12-05",

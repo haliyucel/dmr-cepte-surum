@@ -1,11 +1,11 @@
 {
-  "versionCode": 185,
-  "versionName": "5.18.33",
-  "apk": "DMRCepte-5.18.33.apk",
-  "sha256": "f63b28bdd010d3cf6875e0fed446e1a2331f68cd7780100cf92a5c0237037b34",
+  "versionCode": 186,
+  "versionName": "5.18.34",
+  "apk": "DMRCepte-5.18.34.apk",
+  "sha256": "7d2e15739ad34b2bbf806ddf81ff8b261b2324af5bba7590c5882cf2cda1327f",
   "boyut": 2697495,
   "notlar": {
-    "tr": "Ses çözücü güncellendi: tonlar ve zayıf sinyaldeki davranış gerçek telsizlere daha yakın, alçak frekans uğultusu azaldı; kurulu ses çözücü kendiliğinden güncellenir. Bazı yeni telefonlarda kullanılamayan, daha gerçekçi DMR ses çözücüsü artık yeniden denenebiliyor (Menü → Ses Çözücü).",
-    "en": "Voice decoder updated: tones and behaviour on weak signals are closer to real radios, and low-frequency hum is reduced; the installed decoder updates itself. On some newer phones where it was unavailable, the more realistic DMR decoder can now be tried again (Menu → Vocoder)."
+    "tr": "Ses Çözücü artık ana menüde (Mikrofon Testi'nin altında). Önceki sürümün ses çözücü iyileştirmeleri de bu sürümde: tonlar ve zayıf sinyal gerçek telsizlere daha yakın, uğultu azaldı.",
+    "en": "Vocoder is now in the main menu (below Microphone Test). Also includes the previous version's voice decoder improvements: tones and weak-signal behaviour closer to real radios, less hum."
   }
 }
