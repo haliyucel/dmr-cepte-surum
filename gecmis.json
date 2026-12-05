@@ -1,6 +1,15 @@
 {
   "surumler": [
     {
+      "versionCode": 187,
+      "versionName": "5.18.35",
+      "tarih": "2026-12-05",
+      "notlar": {
+        "tr": "Yeni: Hava Durumu (ana menüde, Son Depremler'in altında): bulunduğunuz yerin şimdiki durumu, önümüzdeki 12 saat ve 3 günlük tahmin; telsiz ekranına uygun. Konum yalnız ekran açılınca, yaklaşık 11 km'ye yuvarlanarak hava servisine gider.",
+        "en": "New: Weather (main menu, below Recent Quakes): current conditions, the next 12 hours and a 3-day forecast for your location; fits the radio screen. Your location is sent to the weather service only when the screen is opened, rounded to about 11 km."
+      }
+    },
+    {
       "versionCode": 186,
       "versionName": "5.18.34",
       "tarih": "2026-12-05",

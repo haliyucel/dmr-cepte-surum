@@ -1,11 +1,11 @@
 {
-  "versionCode": 186,
-  "versionName": "5.18.34",
-  "apk": "DMRCepte-5.18.34.apk",
-  "sha256": "7d2e15739ad34b2bbf806ddf81ff8b261b2324af5bba7590c5882cf2cda1327f",
-  "boyut": 2697495,
+  "versionCode": 187,
+  "versionName": "5.18.35",
+  "apk": "DMRCepte-5.18.35.apk",
+  "sha256": "376e564867c8fcb5197329135c88e0f611043e0130e422c2a4a311b1ab74f2a7",
+  "boyut": 2709856,
   "notlar": {
-    "tr": "Ses Çözücü artık ana menüde (Mikrofon Testi'nin altında). Önceki sürümün ses çözücü iyileştirmeleri de bu sürümde: tonlar ve zayıf sinyal gerçek telsizlere daha yakın, uğultu azaldı.",
-    "en": "Vocoder is now in the main menu (below Microphone Test). Also includes the previous version's voice decoder improvements: tones and weak-signal behaviour closer to real radios, less hum."
+    "tr": "Yeni: Hava Durumu (ana menüde, Son Depremler'in altında): bulunduğunuz yerin şimdiki durumu, önümüzdeki 12 saat ve 3 günlük tahmin; telsiz ekranına uygun. Konum yalnız ekran açılınca, yaklaşık 11 km'ye yuvarlanarak hava servisine gider.",
+    "en": "New: Weather (main menu, below Recent Quakes): current conditions, the next 12 hours and a 3-day forecast for your location; fits the radio screen. Your location is sent to the weather service only when the screen is opened, rounded to about 11 km."
   }
 }

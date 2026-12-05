@@ -1,5 +1,13 @@
 # DMR Cepte — sürüm geçmişi / release history
 
+## 5.18.35 (187) — 2026-12-05
+
+Yeni: Hava Durumu (ana menüde, Son Depremler'in altında): bulunduğunuz yerin şimdiki durumu, önümüzdeki 12 saat ve 3 günlük tahmin; telsiz ekranına uygun. Konum yalnız ekran açılınca, yaklaşık 11 km'ye yuvarlanarak hava servisine gider.
+
+*English:*
+
+New: Weather (main menu, below Recent Quakes): current conditions, the next 12 hours and a 3-day forecast for your location; fits the radio screen. Your location is sent to the weather service only when the screen is opened, rounded to about 11 km.
+
 ## 5.18.34 (186) — 2026-12-05
 
 Ses Çözücü artık ana menüde (Mikrofon Testi'nin altında). Önceki sürümün ses çözücü iyileştirmeleri de bu sürümde: tonlar ve zayıf sinyal gerçek telsizlere daha yakın, uğultu azaldı.
