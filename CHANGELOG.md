@@ -1,5 +1,13 @@
 # DMR Cepte — sürüm geçmişi / release history
 
+## 5.18.33 (185) — 2026-12-05
+
+Ses çözücü güncellendi: tonlar ve zayıf sinyaldeki davranış gerçek telsizlere daha yakın, alçak frekans uğultusu azaldı; kurulu ses çözücü kendiliğinden güncellenir. Bazı yeni telefonlarda kullanılamayan, daha gerçekçi DMR ses çözücüsü artık yeniden denenebiliyor (Menü → Ses Çözücü).
+
+*English:*
+
+Voice decoder updated: tones and behaviour on weak signals are closer to real radios, and low-frequency hum is reduced; the installed decoder updates itself. On some newer phones where it was unavailable, the more realistic DMR decoder can now be tried again (Menu → Vocoder).
+
 ## 5.18.31 (183) — 2026-12-05
 
 Son Depremler: saatler artık cihazınızın saatine göre gösteriliyor (önceden UTC görünüyordu; Türkiye'de 3 saat geri). Her depremin size uzaklığı da yazıyor, örneğin "245 km uzakta". Uzaklık cihazda hesaplanır, konumunuz hiçbir yere gönderilmez; konum kapalıysa uzaklık gösterilmez.

@@ -1,11 +1,11 @@
 {
-  "versionCode": 183,
-  "versionName": "5.18.31",
-  "apk": "DMRCepte-5.18.31.apk",
-  "sha256": "147a1db9b4077ef941261a8533b1e92d122c613d8ae8002247eece70c76bf94d",
+  "versionCode": 185,
+  "versionName": "5.18.33",
+  "apk": "DMRCepte-5.18.33.apk",
+  "sha256": "f63b28bdd010d3cf6875e0fed446e1a2331f68cd7780100cf92a5c0237037b34",
   "boyut": 2697495,
   "notlar": {
-    "tr": "Son Depremler: saatler artık cihazınızın saatine göre gösteriliyor (önceden UTC görünüyordu; Türkiye'de 3 saat geri). Her depremin size uzaklığı da yazıyor, örneğin \"245 km uzakta\". Uzaklık cihazda hesaplanır, konumunuz hiçbir yere gönderilmez; konum kapalıysa uzaklık gösterilmez.",
-    "en": "Recent Earthquakes: times are now shown in your device's time zone (they were shown in UTC). Each earthquake also shows its distance from you, for example \"245 km away\". The distance is calculated on the device and your location is not sent anywhere; with location turned off no distance is shown."
+    "tr": "Ses çözücü güncellendi: tonlar ve zayıf sinyaldeki davranış gerçek telsizlere daha yakın, alçak frekans uğultusu azaldı; kurulu ses çözücü kendiliğinden güncellenir. Bazı yeni telefonlarda kullanılamayan, daha gerçekçi DMR ses çözücüsü artık yeniden denenebiliyor (Menü → Ses Çözücü).",
+    "en": "Voice decoder updated: tones and behaviour on weak signals are closer to real radios, and low-frequency hum is reduced; the installed decoder updates itself. On some newer phones where it was unavailable, the more realistic DMR decoder can now be tried again (Menu → Vocoder)."
   }
 }
