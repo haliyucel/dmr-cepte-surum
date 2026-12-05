@@ -1,5 +1,13 @@
 # DMR Cepte — sürüm geçmişi / release history
 
+## 5.18.36 (188) — 2026-12-06
+
+Hava Durumu yenilendi: hava simgeleri, büyük renkli sıcaklık, saatlik şerit, üç günün sıcaklık aralığı, gün doğumu-batımı ve basınç. Son Depremler: deprem servisi geçici hata verince birkaç kez yeniden dener; olmazsa son listeyi saatiyle gösterir. Konuşma ekranındaki sıcaklık için konum artık yaklaşık 11 km'ye yuvarlanarak gönderilir.
+
+*English:*
+
+Weather redesigned: weather icons, large colour-coded temperature, hourly strip, three-day temperature range, sunrise/sunset and pressure. Recent Quakes: retries a few times when the earthquake service has a temporary error; otherwise shows the last list with its time. The temperature on the talk screen now sends your location rounded to about 11 km.
+
 ## 5.18.35 (187) — 2026-12-05
 
 Yeni: Hava Durumu (ana menüde, Son Depremler'in altında): bulunduğunuz yerin şimdiki durumu, önümüzdeki 12 saat ve 3 günlük tahmin; telsiz ekranına uygun. Konum yalnız ekran açılınca, yaklaşık 11 km'ye yuvarlanarak hava servisine gider.

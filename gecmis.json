@@ -1,6 +1,15 @@
 {
   "surumler": [
     {
+      "versionCode": 188,
+      "versionName": "5.18.36",
+      "tarih": "2026-12-06",
+      "notlar": {
+        "tr": "Hava Durumu yenilendi: hava simgeleri, büyük renkli sıcaklık, saatlik şerit, üç günün sıcaklık aralığı, gün doğumu-batımı ve basınç. Son Depremler: deprem servisi geçici hata verince birkaç kez yeniden dener; olmazsa son listeyi saatiyle gösterir. Konuşma ekranındaki sıcaklık için konum artık yaklaşık 11 km'ye yuvarlanarak gönderilir.",
+        "en": "Weather redesigned: weather icons, large colour-coded temperature, hourly strip, three-day temperature range, sunrise/sunset and pressure. Recent Quakes: retries a few times when the earthquake service has a temporary error; otherwise shows the last list with its time. The temperature on the talk screen now sends your location rounded to about 11 km."
+      }
+    },
+    {
       "versionCode": 187,
       "versionName": "5.18.35",
       "tarih": "2026-12-05",

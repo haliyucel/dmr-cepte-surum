@@ -1,11 +1,11 @@
 {
-  "versionCode": 187,
-  "versionName": "5.18.35",
-  "apk": "DMRCepte-5.18.35.apk",
-  "sha256": "376e564867c8fcb5197329135c88e0f611043e0130e422c2a4a311b1ab74f2a7",
-  "boyut": 2709856,
+  "versionCode": 188,
+  "versionName": "5.18.36",
+  "apk": "DMRCepte-5.18.36.apk",
+  "sha256": "bf28e8a52edecb5299d563bd8ccf46d841b40fc4a3ea119d634cf5bdca772567",
+  "boyut": 2727238,
   "notlar": {
-    "tr": "Yeni: Hava Durumu (ana menüde, Son Depremler'in altında): bulunduğunuz yerin şimdiki durumu, önümüzdeki 12 saat ve 3 günlük tahmin; telsiz ekranına uygun. Konum yalnız ekran açılınca, yaklaşık 11 km'ye yuvarlanarak hava servisine gider.",
-    "en": "New: Weather (main menu, below Recent Quakes): current conditions, the next 12 hours and a 3-day forecast for your location; fits the radio screen. Your location is sent to the weather service only when the screen is opened, rounded to about 11 km."
+    "tr": "Hava Durumu yenilendi: hava simgeleri, büyük renkli sıcaklık, saatlik şerit, üç günün sıcaklık aralığı, gün doğumu-batımı ve basınç. Son Depremler: deprem servisi geçici hata verince birkaç kez yeniden dener; olmazsa son listeyi saatiyle gösterir. Konuşma ekranındaki sıcaklık için konum artık yaklaşık 11 km'ye yuvarlanarak gönderilir.",
+    "en": "Weather redesigned: weather icons, large colour-coded temperature, hourly strip, three-day temperature range, sunrise/sunset and pressure. Recent Quakes: retries a few times when the earthquake service has a temporary error; otherwise shows the last list with its time. The temperature on the talk screen now sends your location rounded to about 11 km."
   }
 }
