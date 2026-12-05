@@ -1,11 +1,11 @@
 {
-  "versionCode": 188,
-  "versionName": "5.18.36",
-  "apk": "DMRCepte-5.18.36.apk",
-  "sha256": "bf28e8a52edecb5299d563bd8ccf46d841b40fc4a3ea119d634cf5bdca772567",
+  "versionCode": 189,
+  "versionName": "5.18.37",
+  "apk": "DMRCepte-5.18.37.apk",
+  "sha256": "d0eedba2a2d2b005d7312ccce44275f9f53380009b08416499192158ed422d28",
   "boyut": 2727238,
   "notlar": {
-    "tr": "Hava Durumu yenilendi: hava simgeleri, büyük renkli sıcaklık, saatlik şerit, üç günün sıcaklık aralığı, gün doğumu-batımı ve basınç. Son Depremler: deprem servisi geçici hata verince birkaç kez yeniden dener; olmazsa son listeyi saatiyle gösterir. Konuşma ekranındaki sıcaklık için konum artık yaklaşık 11 km'ye yuvarlanarak gönderilir.",
-    "en": "Weather redesigned: weather icons, large colour-coded temperature, hourly strip, three-day temperature range, sunrise/sunset and pressure. Recent Quakes: retries a few times when the earthquake service has a temporary error; otherwise shows the last list with its time. The temperature on the talk screen now sends your location rounded to about 11 km."
+    "tr": "Son Depremler: deprem servisinin bir sunucusu arızalıyken liste artık çoğunlukla ilk denemede açılır. Yer adı için konum artık yaklaşık 1 km'ye yuvarlanarak gönderilir.",
+    "en": "Recent Quakes: while one of the earthquake service's servers is faulty, the list now usually opens on the first try. For the place name, your location is now sent rounded to about 1 km."
   }
 }

@@ -1,6 +1,15 @@
 {
   "surumler": [
     {
+      "versionCode": 189,
+      "versionName": "5.18.37",
+      "tarih": "2026-12-06",
+      "notlar": {
+        "tr": "Son Depremler: deprem servisinin bir sunucusu arızalıyken liste artık çoğunlukla ilk denemede açılır. Yer adı için konum artık yaklaşık 1 km'ye yuvarlanarak gönderilir.",
+        "en": "Recent Quakes: while one of the earthquake service's servers is faulty, the list now usually opens on the first try. For the place name, your location is now sent rounded to about 1 km."
+      }
+    },
+    {
       "versionCode": 188,
       "versionName": "5.18.36",
       "tarih": "2026-12-06",
