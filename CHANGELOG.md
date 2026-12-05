@@ -1,5 +1,13 @@
 # DMR Cepte — sürüm geçmişi / release history
 
+## 5.18.37 (189) — 2026-12-06
+
+Son Depremler: deprem servisinin bir sunucusu arızalıyken liste artık çoğunlukla ilk denemede açılır. Yer adı için konum artık yaklaşık 1 km'ye yuvarlanarak gönderilir.
+
+*English:*
+
+Recent Quakes: while one of the earthquake service's servers is faulty, the list now usually opens on the first try. For the place name, your location is now sent rounded to about 1 km.
+
 ## 5.18.36 (188) — 2026-12-06
 
 Hava Durumu yenilendi: hava simgeleri, büyük renkli sıcaklık, saatlik şerit, üç günün sıcaklık aralığı, gün doğumu-batımı ve basınç. Son Depremler: deprem servisi geçici hata verince birkaç kez yeniden dener; olmazsa son listeyi saatiyle gösterir. Konuşma ekranındaki sıcaklık için konum artık yaklaşık 11 km'ye yuvarlanarak gönderilir.
