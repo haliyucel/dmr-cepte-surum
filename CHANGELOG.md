@@ -1,5 +1,13 @@
 # DMR Cepte — sürüm geçmişi / release history
 
+## 5.18.39 (191) — 2026-12-07
+
+Görünüm: Telsiz Ayarları'na Tema ve Vurgu rengi seçimi eklendi. Temalar: Açık (varsayılan), Yumuşak açık, Koyu, Siyah (OLED), Gece (kırmızı, karanlıkta göz uyumunu korur) ve Yüksek karşıtlık; Android 10 ve üstünde Sisteme uy (telefon gece kipindeyse Koyu). 9 vurgu rengi var; Gece ve Yüksek karşıtlıkta renkler sabit. Seçim bütün menülere uygulanır, varsayılan görünüm değişmedi. Bazı cihazlarda açılır pencerelerin başlığı zor okunuyordu, düzeldi.
+
+*English:*
+
+Appearance: Theme and Accent colour options added to Radio Settings. Themes: Light (default), Soft light, Dark, Black (OLED), Night (red, preserves night vision) and High contrast; Follow system on Android 10 and later (Dark when the phone is in night mode). 9 accent colours; Night and High contrast keep fixed colours. The choice applies to all menus; the default look is unchanged. Pop-up dialog titles were hard to read on some devices; fixed.
+
 ## 5.18.38 (190) — 2026-12-06
 
 Hava Durumu: 7 günlük tahmin ve 24 saatlik şerit (3 saat arayla) bütün cihazlarda; küçük ekranlı telsizlerde aşağı kaydırarak okunur. Rakım eklendi: destekleyen cihazlarda GPS'ten deniz seviyesine göre, değilse tahmin noktasının yaklaşık yüksekliği. Durum çubuğu artık yalnız küçük ekranlarda gizlenir (Hava Durumu, Son Depremler, APRS mesaj okuma).
