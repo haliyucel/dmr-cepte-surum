@@ -1,11 +1,11 @@
 {
-  "versionCode": 189,
-  "versionName": "5.18.37",
-  "apk": "DMRCepte-5.18.37.apk",
-  "sha256": "d0eedba2a2d2b005d7312ccce44275f9f53380009b08416499192158ed422d28",
-  "boyut": 2727238,
+  "versionCode": 190,
+  "versionName": "5.18.38",
+  "apk": "DMRCepte-5.18.38.apk",
+  "sha256": "635742ec30523c9eb9056d69b817765bd9d7121bbc775ac78e5d2d8f51e2196b",
+  "boyut": 2735430,
   "notlar": {
-    "tr": "Son Depremler: deprem servisinin bir sunucusu arızalıyken liste artık çoğunlukla ilk denemede açılır. Yer adı için konum artık yaklaşık 1 km'ye yuvarlanarak gönderilir.",
-    "en": "Recent Quakes: while one of the earthquake service's servers is faulty, the list now usually opens on the first try. For the place name, your location is now sent rounded to about 1 km."
+    "tr": "Hava Durumu: 7 günlük tahmin ve 24 saatlik şerit (3 saat arayla) bütün cihazlarda; küçük ekranlı telsizlerde aşağı kaydırarak okunur. Rakım eklendi: destekleyen cihazlarda GPS'ten deniz seviyesine göre, değilse tahmin noktasının yaklaşık yüksekliği. Durum çubuğu artık yalnız küçük ekranlarda gizlenir (Hava Durumu, Son Depremler, APRS mesaj okuma).",
+    "en": "Weather: 7-day forecast and a 24-hour strip (every 3 hours) on all devices; on small-screen radios, scroll down to read it. Elevation added: from GPS above sea level on supported devices, otherwise the approximate height of the forecast point. The status bar is now hidden only on small screens (Weather, Recent Quakes, APRS message reading)."
   }
 }

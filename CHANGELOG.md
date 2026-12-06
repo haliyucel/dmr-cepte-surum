@@ -1,5 +1,13 @@
 # DMR Cepte — sürüm geçmişi / release history
 
+## 5.18.38 (190) — 2026-12-06
+
+Hava Durumu: 7 günlük tahmin ve 24 saatlik şerit (3 saat arayla) bütün cihazlarda; küçük ekranlı telsizlerde aşağı kaydırarak okunur. Rakım eklendi: destekleyen cihazlarda GPS'ten deniz seviyesine göre, değilse tahmin noktasının yaklaşık yüksekliği. Durum çubuğu artık yalnız küçük ekranlarda gizlenir (Hava Durumu, Son Depremler, APRS mesaj okuma).
+
+*English:*
+
+Weather: 7-day forecast and a 24-hour strip (every 3 hours) on all devices; on small-screen radios, scroll down to read it. Elevation added: from GPS above sea level on supported devices, otherwise the approximate height of the forecast point. The status bar is now hidden only on small screens (Weather, Recent Quakes, APRS message reading).
+
 ## 5.18.37 (189) — 2026-12-06
 
 Son Depremler: deprem servisinin bir sunucusu arızalıyken liste artık çoğunlukla ilk denemede açılır. Yer adı için konum artık yaklaşık 1 km'ye yuvarlanarak gönderilir.
