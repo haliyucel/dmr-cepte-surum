@@ -1,6 +1,15 @@
 {
   "surumler": [
     {
+      "versionCode": 193,
+      "versionName": "5.18.41",
+      "tarih": "2026-12-09",
+      "notlar": {
+        "tr": "Yayından gelen ad (Talker Alias): parça parça gelen ad artık yarım ya da bozuk bir harfle bitmiyor. Arıza ayıklama: D-STAR yayınlarındaki kısa mesaj ve konum verisi ile DMR yayınlarındaki konum bilgisi yalnız bağlantı günlüğünde sayılıyor; ekranda değişiklik yok, bu bilgiler hiçbir yere gönderilmez.",
+        "en": "Name from transmission (Talker Alias): a name that arrives in parts no longer ends with a half or broken character. Diagnostics: short messages and position data in D-STAR transmissions, and position data in DMR transmissions, are only counted in the connection log; nothing changes on screen and this information is not sent anywhere."
+      }
+    },
+    {
       "versionCode": 192,
       "versionName": "5.18.40",
       "tarih": "2026-12-08",

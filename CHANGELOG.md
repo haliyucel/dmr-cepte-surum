@@ -1,5 +1,13 @@
 # DMR Cepte — sürüm geçmişi / release history
 
+## 5.18.41 (193) — 2026-12-09
+
+Yayından gelen ad (Talker Alias): parça parça gelen ad artık yarım ya da bozuk bir harfle bitmiyor. Arıza ayıklama: D-STAR yayınlarındaki kısa mesaj ve konum verisi ile DMR yayınlarındaki konum bilgisi yalnız bağlantı günlüğünde sayılıyor; ekranda değişiklik yok, bu bilgiler hiçbir yere gönderilmez.
+
+*English:*
+
+Name from transmission (Talker Alias): a name that arrives in parts no longer ends with a half or broken character. Diagnostics: short messages and position data in D-STAR transmissions, and position data in DMR transmissions, are only counted in the connection log; nothing changes on screen and this information is not sent anywhere.
+
 ## 5.18.40 (192) — 2026-12-08
 
 Görünüm: Ana menüye "Yazı ve Renk" eklendi; Tema ve vurgu rengi Telsiz Ayarları'ndan buraya taşındı. Yazı boyu ayarlanabiliyor: bütün ekranlar için %85–%150 (küçük ekranlı cihazlarda en çok %130), istenirse ekran grubuna göre ayrı ayrı (Ana menü, Konuşma ekranı, Mesajlar ve sohbet, Hava ve deprem, Diğer ekranlar). Varsayılan görünüm değişmedi.

@@ -1,11 +1,11 @@
 {
-  "versionCode": 192,
-  "versionName": "5.18.40",
-  "apk": "DMRCepte-5.18.40.apk",
-  "sha256": "cc6531b73db9d58dfcd6ad5fd592b33ee7a4dcddb8e195aaf65246e595f3b178",
-  "boyut": 2768273,
+  "versionCode": 193,
+  "versionName": "5.18.41",
+  "apk": "DMRCepte-5.18.41.apk",
+  "sha256": "e100ebd8c62de7ebdd17da6ca2e06adc4ffc548b22c8aa787312b19e9287a3cd",
+  "boyut": 2772369,
   "notlar": {
-    "tr": "Görünüm: Ana menüye \"Yazı ve Renk\" eklendi; Tema ve vurgu rengi Telsiz Ayarları'ndan buraya taşındı. Yazı boyu ayarlanabiliyor: bütün ekranlar için %85–%150 (küçük ekranlı cihazlarda en çok %130), istenirse ekran grubuna göre ayrı ayrı (Ana menü, Konuşma ekranı, Mesajlar ve sohbet, Hava ve deprem, Diğer ekranlar). Varsayılan görünüm değişmedi.",
-    "en": "Appearance: new \"Text and Colour\" item in the main menu; Theme and Accent colour moved here from Radio Settings. Text size can be adjusted: 85–150% for all screens (up to 130% on small-screen devices), and optionally per screen group (Main menu, Talk screen, Messages and chat, Weather and earthquakes, Other screens). The default look is unchanged."
+    "tr": "Yayından gelen ad (Talker Alias): parça parça gelen ad artık yarım ya da bozuk bir harfle bitmiyor. Arıza ayıklama: D-STAR yayınlarındaki kısa mesaj ve konum verisi ile DMR yayınlarındaki konum bilgisi yalnız bağlantı günlüğünde sayılıyor; ekranda değişiklik yok, bu bilgiler hiçbir yere gönderilmez.",
+    "en": "Name from transmission (Talker Alias): a name that arrives in parts no longer ends with a half or broken character. Diagnostics: short messages and position data in D-STAR transmissions, and position data in DMR transmissions, are only counted in the connection log; nothing changes on screen and this information is not sent anywhere."
   }
 }
