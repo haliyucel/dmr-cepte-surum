@@ -1,11 +1,11 @@
 {
-  "versionCode": 191,
-  "versionName": "5.18.39",
-  "apk": "DMRCepte-5.18.39.apk",
-  "sha256": "17d2c7bf0afedabc36213a1e4dd81fd0218d12857f2536747fa99a15243ae36a",
-  "boyut": 2755910,
+  "versionCode": 192,
+  "versionName": "5.18.40",
+  "apk": "DMRCepte-5.18.40.apk",
+  "sha256": "cc6531b73db9d58dfcd6ad5fd592b33ee7a4dcddb8e195aaf65246e595f3b178",
+  "boyut": 2768273,
   "notlar": {
-    "tr": "Görünüm: Telsiz Ayarları'na Tema ve Vurgu rengi seçimi eklendi. Temalar: Açık (varsayılan), Yumuşak açık, Koyu, Siyah (OLED), Gece (kırmızı, karanlıkta göz uyumunu korur) ve Yüksek karşıtlık; Android 10 ve üstünde Sisteme uy (telefon gece kipindeyse Koyu). 9 vurgu rengi var; Gece ve Yüksek karşıtlıkta renkler sabit. Seçim bütün menülere uygulanır, varsayılan görünüm değişmedi. Bazı cihazlarda açılır pencerelerin başlığı zor okunuyordu, düzeldi.",
-    "en": "Appearance: Theme and Accent colour options added to Radio Settings. Themes: Light (default), Soft light, Dark, Black (OLED), Night (red, preserves night vision) and High contrast; Follow system on Android 10 and later (Dark when the phone is in night mode). 9 accent colours; Night and High contrast keep fixed colours. The choice applies to all menus; the default look is unchanged. Pop-up dialog titles were hard to read on some devices; fixed."
+    "tr": "Görünüm: Ana menüye \"Yazı ve Renk\" eklendi; Tema ve vurgu rengi Telsiz Ayarları'ndan buraya taşındı. Yazı boyu ayarlanabiliyor: bütün ekranlar için %85–%150 (küçük ekranlı cihazlarda en çok %130), istenirse ekran grubuna göre ayrı ayrı (Ana menü, Konuşma ekranı, Mesajlar ve sohbet, Hava ve deprem, Diğer ekranlar). Varsayılan görünüm değişmedi.",
+    "en": "Appearance: new \"Text and Colour\" item in the main menu; Theme and Accent colour moved here from Radio Settings. Text size can be adjusted: 85–150% for all screens (up to 130% on small-screen devices), and optionally per screen group (Main menu, Talk screen, Messages and chat, Weather and earthquakes, Other screens). The default look is unchanged."
   }
 }

@@ -1,5 +1,13 @@
 # DMR Cepte — sürüm geçmişi / release history
 
+## 5.18.40 (192) — 2026-12-08
+
+Görünüm: Ana menüye "Yazı ve Renk" eklendi; Tema ve vurgu rengi Telsiz Ayarları'ndan buraya taşındı. Yazı boyu ayarlanabiliyor: bütün ekranlar için %85–%150 (küçük ekranlı cihazlarda en çok %130), istenirse ekran grubuna göre ayrı ayrı (Ana menü, Konuşma ekranı, Mesajlar ve sohbet, Hava ve deprem, Diğer ekranlar). Varsayılan görünüm değişmedi.
+
+*English:*
+
+Appearance: new "Text and Colour" item in the main menu; Theme and Accent colour moved here from Radio Settings. Text size can be adjusted: 85–150% for all screens (up to 130% on small-screen devices), and optionally per screen group (Main menu, Talk screen, Messages and chat, Weather and earthquakes, Other screens). The default look is unchanged.
+
 ## 5.18.39 (191) — 2026-12-07
 
 Görünüm: Telsiz Ayarları'na Tema ve Vurgu rengi seçimi eklendi. Temalar: Açık (varsayılan), Yumuşak açık, Koyu, Siyah (OLED), Gece (kırmızı, karanlıkta göz uyumunu korur) ve Yüksek karşıtlık; Android 10 ve üstünde Sisteme uy (telefon gece kipindeyse Koyu). 9 vurgu rengi var; Gece ve Yüksek karşıtlıkta renkler sabit. Seçim bütün menülere uygulanır, varsayılan görünüm değişmedi. Bazı cihazlarda açılır pencerelerin başlığı zor okunuyordu, düzeldi.
