@@ -1,5 +1,13 @@
 # DMR Cepte — sürüm geçmişi / release history
 
+## 5.18.42 (194) — 2026-12-09
+
+Son konuşanlar: İstasyonun yayınla gönderdiği ek bilgi, satırın kayan yazısında ad ve şehirden sonra ayrı renkte görünüyor: D-STAR'da kısa mesaj ve konum, DMR'de konum; M17 ekleri de aynı renkte. Konum, kendi konumunuz biliniyorsa uzaklık olarak yazılır; yalnız bellekte tutulur ve hiçbir yere gönderilmez. Arıza ayıklama: D-STAR yayınlarında başlığın yolda değiştirilen alanları (ör. yansıtıcı adı) ayırt edilebildiğinde bağlantı günlüğünde artık başlık hatası sayılmıyor; ses bundan hiç etkilenmiyordu.
+
+*English:*
+
+Recent talkers: extra information sent with a transmission now appears in a separate colour in the row's scrolling text, after the name and city: short message and position on D-STAR, position on DMR; M17 extras use the same colour. Position is shown as a distance when your own position is known; it is kept in memory only and is not sent anywhere. Diagnostics: in D-STAR transmissions, header fields rewritten along the way (e.g. the reflector name) are no longer counted as header errors in the connection log when they can be identified; audio was never affected.
+
 ## 5.18.41 (193) — 2026-12-09
 
 Yayından gelen ad (Talker Alias): parça parça gelen ad artık yarım ya da bozuk bir harfle bitmiyor. Arıza ayıklama: D-STAR yayınlarındaki kısa mesaj ve konum verisi ile DMR yayınlarındaki konum bilgisi yalnız bağlantı günlüğünde sayılıyor; ekranda değişiklik yok, bu bilgiler hiçbir yere gönderilmez.

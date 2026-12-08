@@ -1,11 +1,11 @@
 {
-  "versionCode": 193,
-  "versionName": "5.18.41",
-  "apk": "DMRCepte-5.18.41.apk",
-  "sha256": "e100ebd8c62de7ebdd17da6ca2e06adc4ffc548b22c8aa787312b19e9287a3cd",
-  "boyut": 2772369,
+  "versionCode": 194,
+  "versionName": "5.18.42",
+  "apk": "DMRCepte-5.18.42.apk",
+  "sha256": "f54f5b5dfe5c99985479427f3693270cb03877f616b73dffc0f1b86f74edd454",
+  "boyut": 2776465,
   "notlar": {
-    "tr": "Yayından gelen ad (Talker Alias): parça parça gelen ad artık yarım ya da bozuk bir harfle bitmiyor. Arıza ayıklama: D-STAR yayınlarındaki kısa mesaj ve konum verisi ile DMR yayınlarındaki konum bilgisi yalnız bağlantı günlüğünde sayılıyor; ekranda değişiklik yok, bu bilgiler hiçbir yere gönderilmez.",
-    "en": "Name from transmission (Talker Alias): a name that arrives in parts no longer ends with a half or broken character. Diagnostics: short messages and position data in D-STAR transmissions, and position data in DMR transmissions, are only counted in the connection log; nothing changes on screen and this information is not sent anywhere."
+    "tr": "Son konuşanlar: İstasyonun yayınla gönderdiği ek bilgi, satırın kayan yazısında ad ve şehirden sonra ayrı renkte görünüyor: D-STAR'da kısa mesaj ve konum, DMR'de konum; M17 ekleri de aynı renkte. Konum, kendi konumunuz biliniyorsa uzaklık olarak yazılır; yalnız bellekte tutulur ve hiçbir yere gönderilmez. Arıza ayıklama: D-STAR yayınlarında başlığın yolda değiştirilen alanları (ör. yansıtıcı adı) ayırt edilebildiğinde bağlantı günlüğünde artık başlık hatası sayılmıyor; ses bundan hiç etkilenmiyordu.",
+    "en": "Recent talkers: extra information sent with a transmission now appears in a separate colour in the row's scrolling text, after the name and city: short message and position on D-STAR, position on DMR; M17 extras use the same colour. Position is shown as a distance when your own position is known; it is kept in memory only and is not sent anywhere. Diagnostics: in D-STAR transmissions, header fields rewritten along the way (e.g. the reflector name) are no longer counted as header errors in the connection log when they can be identified; audio was never affected."
   }
 }
