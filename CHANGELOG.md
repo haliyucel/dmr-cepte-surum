@@ -1,5 +1,13 @@
 # DMR Cepte — sürüm geçmişi / release history
 
+## 5.18.46 (198) — 2026-12-13
+
+Yeni: PTT kilidi tuşu. PTT tuşu ekranından bir tuş atanır; bu tuşu 1 sn basılı tutmak PTT kilidini Telsiz Ayarları'na girmeden açar ya da kapatır, kısa basışta tuş kendi işini yapar. Tuşlu telsizlerde de çalışır. Bir TG'ye geçtiğinizde o TG'de süren konuşma artık sonraki konuşmacıyı beklemeden hemen ekranda, son konuşanlarda ve ses kaydında görünür. BrandMeister bir yayını geçirmeyip TG numarasından sesli "Talkgroup Blocked" bildirimi gönderdiğinde bu artık özel görüşme sayılmaz, PTT TG'de kalır; ekranda uyarı çıkar ve terminal bağlantısında o TG'nin aboneliği bir kez yenilenir. Kişi kimliği olmayan numaralardan (TG ve hizmet numaraları) gelen özel çağrılar da görüşme kurmaz (Papağan hariç); ses yine çalar.
+
+*English:*
+
+New: PTT lock key. Assign a key on the PTT key screen; holding it for 1 s turns the PTT lock on or off without opening Radio Settings, and a short press does the key's usual job. Works on keypad radios too. When you switch to a talkgroup, a transmission already in progress there now shows at once on screen, in the last heard list and in recordings, without waiting for the next speaker. When BrandMeister does not pass a transmission and sends its spoken "Talkgroup Blocked" notice from the talkgroup number, this is no longer treated as a private call and PTT stays on the talkgroup; a warning is shown and, on terminal connections, that talkgroup's subscription is renewed once. Private calls from numbers that are not personal IDs (talkgroups and services) no longer start a private call session (except the Parrot); the audio still plays.
+
 ## 5.18.45 (197) — 2026-12-13
 
 Yeni: PTT kilidi. Telsiz Ayarları'nda ya da web panelinde açıldığında ekrandaki PTT düğmesi, PTT tuşu, Bluetooth ve harici PTT yayın başlatmaz; dinleme sürer. Dokunmatik ekranlı cihazlarda dokunmatik kilit: PTT tuşu ekranından bir kilit tuşu atanır; tuşu 1 sn basılı tutmak kilitler ya da açar, ekrana 3 sn basılı tutmak da kilidi açar. EchoLink: web panelinde "Kayıtlı node'lar" listesi (ekle, sil, seç); liste cihazda Node Ara ekranının en üstünde görünür. Konuşma ekranındaki EchoLink kutusu node numarası yerine çağrı işaretini gösterir. Yazı boyu %50'ye kadar küçültülebilir. Eski Android sürümlerinde iki sohbet sunucusuna bağlanamama ve cihaz raporundaki bildirim satırı hatası düzeltildi.

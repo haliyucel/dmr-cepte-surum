@@ -1,11 +1,11 @@
 {
-  "versionCode": 197,
-  "versionName": "5.18.45",
-  "apk": "DMRCepte-5.18.45.apk",
-  "sha256": "ed0c72f03ab7b3c8cb9461010e3b5c4d9a7d47ef09a060cbce4432fb8c3931d9",
-  "boyut": 2817425,
+  "versionCode": 198,
+  "versionName": "5.18.46",
+  "apk": "DMRCepte-5.18.46.apk",
+  "sha256": "dd7a11b69576522aa082b554a54e885af9197dbcf33a6f38874f2bc2909698a7",
+  "boyut": 2825617,
   "notlar": {
-    "tr": "Yeni: PTT kilidi. Telsiz Ayarları'nda ya da web panelinde açıldığında ekrandaki PTT düğmesi, PTT tuşu, Bluetooth ve harici PTT yayın başlatmaz; dinleme sürer. Dokunmatik ekranlı cihazlarda dokunmatik kilit: PTT tuşu ekranından bir kilit tuşu atanır; tuşu 1 sn basılı tutmak kilitler ya da açar, ekrana 3 sn basılı tutmak da kilidi açar. EchoLink: web panelinde \"Kayıtlı node'lar\" listesi (ekle, sil, seç); liste cihazda Node Ara ekranının en üstünde görünür. Konuşma ekranındaki EchoLink kutusu node numarası yerine çağrı işaretini gösterir. Yazı boyu %50'ye kadar küçültülebilir. Eski Android sürümlerinde iki sohbet sunucusuna bağlanamama ve cihaz raporundaki bildirim satırı hatası düzeltildi.",
-    "en": "New: PTT lock. When turned on in Radio Settings or the web panel, the on-screen PTT button, the PTT key, Bluetooth and external PTT do not start a transmission; listening continues. Touch lock on touchscreen devices: assign a lock key on the PTT key screen; holding it for 1 s locks or unlocks, and holding a finger on the screen for 3 s also unlocks. EchoLink: a \"Saved nodes\" list in the web panel (add, delete, select); on the device it appears at the top of Find Node. The EchoLink box on the talk screen shows the node's callsign instead of its number. Text size can now go down to 50%. Fixed two chat servers not connecting on older Android versions and a notification line error in the device report."
+    "tr": "Yeni: PTT kilidi tuşu. PTT tuşu ekranından bir tuş atanır; bu tuşu 1 sn basılı tutmak PTT kilidini Telsiz Ayarları'na girmeden açar ya da kapatır, kısa basışta tuş kendi işini yapar. Tuşlu telsizlerde de çalışır. Bir TG'ye geçtiğinizde o TG'de süren konuşma artık sonraki konuşmacıyı beklemeden hemen ekranda, son konuşanlarda ve ses kaydında görünür. BrandMeister bir yayını geçirmeyip TG numarasından sesli \"Talkgroup Blocked\" bildirimi gönderdiğinde bu artık özel görüşme sayılmaz, PTT TG'de kalır; ekranda uyarı çıkar ve terminal bağlantısında o TG'nin aboneliği bir kez yenilenir. Kişi kimliği olmayan numaralardan (TG ve hizmet numaraları) gelen özel çağrılar da görüşme kurmaz (Papağan hariç); ses yine çalar.",
+    "en": "New: PTT lock key. Assign a key on the PTT key screen; holding it for 1 s turns the PTT lock on or off without opening Radio Settings, and a short press does the key's usual job. Works on keypad radios too. When you switch to a talkgroup, a transmission already in progress there now shows at once on screen, in the last heard list and in recordings, without waiting for the next speaker. When BrandMeister does not pass a transmission and sends its spoken \"Talkgroup Blocked\" notice from the talkgroup number, this is no longer treated as a private call and PTT stays on the talkgroup; a warning is shown and, on terminal connections, that talkgroup's subscription is renewed once. Private calls from numbers that are not personal IDs (talkgroups and services) no longer start a private call session (except the Parrot); the audio still plays."
   }
 }
