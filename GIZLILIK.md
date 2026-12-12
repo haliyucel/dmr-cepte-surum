@@ -1,6 +1,6 @@
 # DMR Cepte — Gizlilik Politikası
 
-**Son güncelleme:** 30 Kasım 2026 (sürüm 5.18.30)
+**Son güncelleme:** 12 Aralık 2026 (sürüm 5.18.43)
 **Geliştirici:** TA6HY — Hasan Ali YÜCEL
 **İletişim:** haliyucel@gmail.com
 **Lisans:** Ücretsiz kullanım, tüm hakları saklıdır (5.17.1'den itibaren; üçüncü taraf bileşenler kendi lisanslarına tabidir)
@@ -216,9 +216,13 @@ sunucusu açabilir (8080 portu).
   ekranı açıkken çalışır; ayardan sürekli açık tutulabilir.
 - Her açılışta **altı haneli yeni bir PIN** üretilir ve telsizin ekranında gösterilir.
   PIN'i bilmeyen giremez. 10 hatalı denemeden sonra sunucu kendini kapatır.
+- 5.18.43'ten beri ses kaydını açtıysanız kayıtlar da panelin Ses Kayıtları sayfasından
+  bilgisayarınıza indirilebilir. İndirme yalnızca siz bir bağlantıya tıklayınca olur;
+  kayıtlar başka bir yere gönderilmez.
 - Bağlantı düz HTTP'dir (sertifika gerektirmemesi için). Yedek dosyası parolaları
   yalnızca isterseniz ve sizin belirlediğiniz yedek parolasıyla şifreli içerir. Bu yüzden paneli **yalnızca güvendiğiniz bir ağda** açık tutun:
-  aynı Wi-Fi'daki biri trafiği dinleyebilir ya da PIN'i bilirse ayarlarınızı görebilir.
+  aynı Wi-Fi'daki biri trafiği dinleyebilir ya da PIN'i bilirse ayarlarınızı görebilir ve
+  ses kayıtlarınızı indirebilir.
 
 ---
 
@@ -291,7 +295,7 @@ Soru veya talepleriniz için: **haliyucel@gmail.com**
 
 # DMR Cepte — Privacy Policy (English)
 
-**Last updated:** 30 November 2026 (version 5.18.30)
+**Last updated:** 12 December 2026 (version 5.18.43)
 **Developer:** TA6HY — Hasan Ali YÜCEL · haliyucel@gmail.com
 **License:** Free to use, all rights reserved (from version 5.17.1; third-party components keep their own licenses)
 
@@ -497,8 +501,11 @@ The app can run a small web server on the radio (port 8080) so you can enter set
 a computer. It is reachable **only on your own Wi-Fi**, runs while the web panel screen is
 open (or always, if you enable that), is protected by a **six-digit PIN regenerated at
 every start and shown on the radio screen**, and shuts itself down after 10 failed
-attempts. The connection is plain HTTP and the backup file includes passwords only if you
-choose, encrypted with a backup password you set, so only keep the panel open on a network you trust.
+attempts. Since 5.18.43, if voice recording is on, the recordings can also be downloaded to
+your computer from the panel's Recordings page; this happens only when you click a download
+link, and the recordings are not sent anywhere else. The connection is plain HTTP and the backup file includes passwords only if you
+choose, encrypted with a backup password you set, so only keep the panel open on a network you trust:
+someone on the same Wi-Fi could listen to the traffic or, knowing the PIN, see your settings and download your recordings.
 
 ## Permissions
 
