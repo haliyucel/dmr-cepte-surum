@@ -1,6 +1,15 @@
 {
   "surumler": [
     {
+      "versionCode": 196,
+      "versionName": "5.18.44",
+      "tarih": "2026-12-12",
+      "notlar": {
+        "tr": "ADN: sunucu parolayı üst üste 3 kez reddederse uygulama yeniden denemeyi bırakır ve ekranda \"Parola reddedildi\" uyarısı gösterir (TGIF'te olduğu gibi). Böylece hatalı parolayla saatte onlarca giriş denenmez. Parolayı ayarlardan değiştirdiğinizde ya da elle bağlandığınızda yeniden bağlanır.",
+        "en": "ADN: if the server rejects the password 3 times in a row, the app stops retrying and shows \"Password rejected\" (as with TGIF), so it no longer makes dozens of failed logins per hour. It reconnects when you change the password in settings or connect manually."
+      }
+    },
+    {
       "versionCode": 195,
       "versionName": "5.18.43",
       "tarih": "2026-12-12",
