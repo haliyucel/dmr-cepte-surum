@@ -1,5 +1,13 @@
 # DMR Cepte — sürüm geçmişi / release history
 
+## 5.18.44 (196) — 2026-12-12
+
+ADN: sunucu parolayı üst üste 3 kez reddederse uygulama yeniden denemeyi bırakır ve ekranda "Parola reddedildi" uyarısı gösterir (TGIF'te olduğu gibi). Böylece hatalı parolayla saatte onlarca giriş denenmez. Parolayı ayarlardan değiştirdiğinizde ya da elle bağlandığınızda yeniden bağlanır.
+
+*English:*
+
+ADN: if the server rejects the password 3 times in a row, the app stops retrying and shows "Password rejected" (as with TGIF), so it no longer makes dozens of failed logins per hour. It reconnects when you change the password in settings or connect manually.
+
 ## 5.18.43 (195) — 2026-12-12
 
 Web paneli: yeni Ses Kayıtları sayfası. Ses kaydını açtıysanız kayıtları bilgisayara indirebilirsiniz: hepsi tek dosya, istediğiniz tek TG ya da her TG ayrı dosya (tek ZIP içinde). Kayıtlar eskiden yeniye birleştirilir, aralarına 1 sn sessizlik konur. İki biçim var: her bilgisayarda ve telefonda çalan ses dosyası (cihaz inerken hazırlar; yavaş cihazlarda 1 saatlik ses yaklaşık 5–6 dakika sürer) ya da hemen inen, yaklaşık 10 kat küçük sıkıştırılmış dosya. Gizlilik politikasının web paneli bölümü buna göre güncellendi.
