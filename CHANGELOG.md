@@ -1,5 +1,13 @@
 # DMR Cepte — sürüm geçmişi / release history
 
+## 5.18.43 (195) — 2026-12-12
+
+Web paneli: yeni Ses Kayıtları sayfası. Ses kaydını açtıysanız kayıtları bilgisayara indirebilirsiniz: hepsi tek dosya, istediğiniz tek TG ya da her TG ayrı dosya (tek ZIP içinde). Kayıtlar eskiden yeniye birleştirilir, aralarına 1 sn sessizlik konur. İki biçim var: her bilgisayarda ve telefonda çalan ses dosyası (cihaz inerken hazırlar; yavaş cihazlarda 1 saatlik ses yaklaşık 5–6 dakika sürer) ya da hemen inen, yaklaşık 10 kat küçük sıkıştırılmış dosya. Gizlilik politikasının web paneli bölümü buna göre güncellendi.
+
+*English:*
+
+Web panel: new Recordings page. If voice recording is on, you can download the recordings to a computer: all in one file, a single talkgroup, or one file per talkgroup (in a single ZIP). Recordings are joined oldest first with 1 s of silence between them. Two formats: an audio file that plays on any computer or phone (the device prepares it while downloading; about 5–6 minutes per hour of audio on slow devices) or a compressed file about 10 times smaller that downloads at once. The web panel section of the privacy policy was updated accordingly.
+
 ## 5.18.42 (194) — 2026-12-09
 
 Son konuşanlar: İstasyonun yayınla gönderdiği ek bilgi, satırın kayan yazısında ad ve şehirden sonra ayrı renkte görünüyor: D-STAR'da kısa mesaj ve konum, DMR'de konum; M17 ekleri de aynı renkte. Konum, kendi konumunuz biliniyorsa uzaklık olarak yazılır; yalnız bellekte tutulur ve hiçbir yere gönderilmez. Arıza ayıklama: D-STAR yayınlarında başlığın yolda değiştirilen alanları (ör. yansıtıcı adı) ayırt edilebildiğinde bağlantı günlüğünde artık başlık hatası sayılmıyor; ses bundan hiç etkilenmiyordu.

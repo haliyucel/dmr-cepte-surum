@@ -1,6 +1,15 @@
 {
   "surumler": [
     {
+      "versionCode": 195,
+      "versionName": "5.18.43",
+      "tarih": "2026-12-12",
+      "notlar": {
+        "tr": "Web paneli: yeni Ses Kayıtları sayfası. Ses kaydını açtıysanız kayıtları bilgisayara indirebilirsiniz: hepsi tek dosya, istediğiniz tek TG ya da her TG ayrı dosya (tek ZIP içinde). Kayıtlar eskiden yeniye birleştirilir, aralarına 1 sn sessizlik konur. İki biçim var: her bilgisayarda ve telefonda çalan ses dosyası (cihaz inerken hazırlar; yavaş cihazlarda 1 saatlik ses yaklaşık 5–6 dakika sürer) ya da hemen inen, yaklaşık 10 kat küçük sıkıştırılmış dosya. Gizlilik politikasının web paneli bölümü buna göre güncellendi.",
+        "en": "Web panel: new Recordings page. If voice recording is on, you can download the recordings to a computer: all in one file, a single talkgroup, or one file per talkgroup (in a single ZIP). Recordings are joined oldest first with 1 s of silence between them. Two formats: an audio file that plays on any computer or phone (the device prepares it while downloading; about 5–6 minutes per hour of audio on slow devices) or a compressed file about 10 times smaller that downloads at once. The web panel section of the privacy policy was updated accordingly."
+      }
+    },
+    {
       "versionCode": 194,
       "versionName": "5.18.42",
       "tarih": "2026-12-09",

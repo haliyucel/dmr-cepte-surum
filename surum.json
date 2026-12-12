@@ -1,11 +1,11 @@
 {
-  "versionCode": 194,
-  "versionName": "5.18.42",
-  "apk": "DMRCepte-5.18.42.apk",
-  "sha256": "f54f5b5dfe5c99985479427f3693270cb03877f616b73dffc0f1b86f74edd454",
-  "boyut": 2776465,
+  "versionCode": 195,
+  "versionName": "5.18.43",
+  "apk": "DMRCepte-5.18.43.apk",
+  "sha256": "679f1f68901d0c45783453aa46e3fbf16b0ec9723c5602b023915a449e98e853",
+  "boyut": 2792849,
   "notlar": {
-    "tr": "Son konuşanlar: İstasyonun yayınla gönderdiği ek bilgi, satırın kayan yazısında ad ve şehirden sonra ayrı renkte görünüyor: D-STAR'da kısa mesaj ve konum, DMR'de konum; M17 ekleri de aynı renkte. Konum, kendi konumunuz biliniyorsa uzaklık olarak yazılır; yalnız bellekte tutulur ve hiçbir yere gönderilmez. Arıza ayıklama: D-STAR yayınlarında başlığın yolda değiştirilen alanları (ör. yansıtıcı adı) ayırt edilebildiğinde bağlantı günlüğünde artık başlık hatası sayılmıyor; ses bundan hiç etkilenmiyordu.",
-    "en": "Recent talkers: extra information sent with a transmission now appears in a separate colour in the row's scrolling text, after the name and city: short message and position on D-STAR, position on DMR; M17 extras use the same colour. Position is shown as a distance when your own position is known; it is kept in memory only and is not sent anywhere. Diagnostics: in D-STAR transmissions, header fields rewritten along the way (e.g. the reflector name) are no longer counted as header errors in the connection log when they can be identified; audio was never affected."
+    "tr": "Web paneli: yeni Ses Kayıtları sayfası. Ses kaydını açtıysanız kayıtları bilgisayara indirebilirsiniz: hepsi tek dosya, istediğiniz tek TG ya da her TG ayrı dosya (tek ZIP içinde). Kayıtlar eskiden yeniye birleştirilir, aralarına 1 sn sessizlik konur. İki biçim var: her bilgisayarda ve telefonda çalan ses dosyası (cihaz inerken hazırlar; yavaş cihazlarda 1 saatlik ses yaklaşık 5–6 dakika sürer) ya da hemen inen, yaklaşık 10 kat küçük sıkıştırılmış dosya. Gizlilik politikasının web paneli bölümü buna göre güncellendi.",
+    "en": "Web panel: new Recordings page. If voice recording is on, you can download the recordings to a computer: all in one file, a single talkgroup, or one file per talkgroup (in a single ZIP). Recordings are joined oldest first with 1 s of silence between them. Two formats: an audio file that plays on any computer or phone (the device prepares it while downloading; about 5–6 minutes per hour of audio on slow devices) or a compressed file about 10 times smaller that downloads at once. The web panel section of the privacy policy was updated accordingly."
   }
 }
