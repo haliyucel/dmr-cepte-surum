@@ -1,5 +1,13 @@
 # DMR Cepte — sürüm geçmişi / release history
 
+## 5.18.47 (199) — 2026-12-13
+
+Yeni: web panelinde kurulan EchoLink kayıtlı node listesi artık telsizde Menü → EchoLink ekranının en üstünde; listeden seçilen node'a hemen geçilir. Node Ara ekranı da dizin alınamadığında kayıtlı node'ları göstermeye devam eder. Telsiz Ayarları'na ve web paneline "Ekrandaki PTT düğmesini gizle" ayarı eklendi: açıkken Konuşma ekranındaki PTT düğmesi görünmez, yayın yalnız fiziksel, harici ya da Bluetooth PTT tuşuyla yapılır. LED: bazı POC telsizlerde kullanılan ek LED yöntemleri eklendi; Android 8 ve üstünde bildirim ışığının rengi her durum için ayrı kanaldan verilir, böylece kendi yayınınız kırmızı görünebilir. Cihaz raporunda LED yolları ve PTT düğmesi ayarı da yer alır.
+
+*English:*
+
+New: the EchoLink saved node list set up in the web panel now appears at the top of Menu → EchoLink on the radio; picking a node switches to it right away. Find Node also keeps showing saved nodes when the directory cannot be loaded. Radio Settings and the web panel have a new "Hide on-screen PTT button" option: when on, the PTT button on the Talk screen is hidden and you transmit only with the physical, external or Bluetooth PTT key. LED: additional LED methods used by some PoC radios were added; on Android 8 and later the notification light colour comes from a separate channel for each state, so your own transmission can show red. The device report also lists the LED methods and the PTT button setting.
+
 ## 5.18.46 (198) — 2026-12-13
 
 Yeni: PTT kilidi tuşu. PTT tuşu ekranından bir tuş atanır; bu tuşu 1 sn basılı tutmak PTT kilidini Telsiz Ayarları'na girmeden açar ya da kapatır, kısa basışta tuş kendi işini yapar. Tuşlu telsizlerde de çalışır. Bir TG'ye geçtiğinizde o TG'de süren konuşma artık sonraki konuşmacıyı beklemeden hemen ekranda, son konuşanlarda ve ses kaydında görünür. BrandMeister bir yayını geçirmeyip TG numarasından sesli "Talkgroup Blocked" bildirimi gönderdiğinde bu artık özel görüşme sayılmaz, PTT TG'de kalır; ekranda uyarı çıkar ve terminal bağlantısında o TG'nin aboneliği bir kez yenilenir. Kişi kimliği olmayan numaralardan (TG ve hizmet numaraları) gelen özel çağrılar da görüşme kurmaz (Papağan hariç); ses yine çalar.
