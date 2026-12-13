@@ -1,11 +1,11 @@
 {
-  "versionCode": 201,
-  "versionName": "5.18.49",
-  "apk": "DMRCepte-5.18.49.apk",
-  "sha256": "7f57fb73bbc3c4cf0d6bd03766674ca060ca7e6279e5ac9044e070cfaf33aae2",
-  "boyut": 2862553,
+  "versionCode": 202,
+  "versionName": "5.18.50",
+  "apk": "DMRCepte-5.18.50.apk",
+  "sha256": "e0224cde68a98ea1cdd9f33a30a4482c7f4da0a1f56713ad8afc0174ca4d7f16",
+  "boyut": 2870745,
   "notlar": {
-    "tr": "Yeni: Tuş eylemleri. PTT Tuşu ekranının en altından PTT dışındaki en çok 3 tuşa (ör. CALL, yan tuş, ses tuşu) Konuşma ekranında 1, 2, 3 basış ve uzun basış için ayrı iş verilebilir: Favoriler, Ana menü, PTT kilidi aç/kapat, Son konuşanlar listesi. Eylem atanmamış basışta tuş kendi işini yapar. Böylece dokunmatik ekranı olmayan telsizlerde de favoriler tuşla açılır; eylemler web panelinden de seçilebilir. Favori (yıldız) düğmesi artık varsayılan olarak yalnız dokunmatik ekranlı cihazlarda görünür. EchoLink: listenin başında uzun açıklama yerine kısa ad ve node numarası yazar. Aynı çağrı işaretiyle başka bir cihaz EchoLink'e girişliyken bağlantı engeli aynen sürer; ancak node'u elle seçtiğinizde dizine hemen yeniden bakılır, diğer cihaz çıkmışsa beklemeden bağlanılır.",
-    "en": "New: Key actions. At the bottom of the PTT Key screen you can give up to 3 keys other than PTT (e.g. CALL, a side key, a volume key) separate jobs on the Talk screen for 1, 2, 3 presses and a long press: Favorites, Main menu, Toggle PTT lock, Last talkers list. A press with no action keeps the key's own function. Radios without a touchscreen can now open favorites with a key; the actions can also be chosen in the web panel. The favorites (star) button is now shown by default only on devices with a touchscreen. EchoLink: the top of the list shows the short name and node number instead of a long description. While another device is logged in to EchoLink with the same callsign the block still applies, but when you pick a node yourself the directory is checked again right away and, if the other device has left, it connects without waiting."
+    "tr": "Tuş atama ekranında (PTT tuşu, PTT kilidi tuşu, dokunmatik kilit tuşu ve tuş eylemleri) yakalama artık geri alınabilir: yakalama sırasında GERİ tuşu iptal eder, basılan tuş kaydedilmeden önce \"kaydedilsin mi?\" diye sorulur, 15 saniye tuşa basılmazsa yakalama kendiliğinden biter. Böylece yanlışlıkla basılan bir tuş PTT tuşu olarak kaydedilmez.",
+    "en": "On the key assignment screen (PTT key, PTT lock key, touch lock key and key actions) a capture can now be undone: BACK cancels it while waiting, the pressed key is confirmed before it is saved, and the capture ends by itself if no key is pressed for 15 seconds. A key pressed by mistake is no longer saved as the PTT key."
   }
 }

@@ -1,5 +1,13 @@
 # DMR Cepte — sürüm geçmişi / release history
 
+## 5.18.50 (202) — 2026-12-14
+
+Tuş atama ekranında (PTT tuşu, PTT kilidi tuşu, dokunmatik kilit tuşu ve tuş eylemleri) yakalama artık geri alınabilir: yakalama sırasında GERİ tuşu iptal eder, basılan tuş kaydedilmeden önce "kaydedilsin mi?" diye sorulur, 15 saniye tuşa basılmazsa yakalama kendiliğinden biter. Böylece yanlışlıkla basılan bir tuş PTT tuşu olarak kaydedilmez.
+
+*English:*
+
+On the key assignment screen (PTT key, PTT lock key, touch lock key and key actions) a capture can now be undone: BACK cancels it while waiting, the pressed key is confirmed before it is saved, and the capture ends by itself if no key is pressed for 15 seconds. A key pressed by mistake is no longer saved as the PTT key.
+
 ## 5.18.49 (201) — 2026-12-13
 
 Yeni: Tuş eylemleri. PTT Tuşu ekranının en altından PTT dışındaki en çok 3 tuşa (ör. CALL, yan tuş, ses tuşu) Konuşma ekranında 1, 2, 3 basış ve uzun basış için ayrı iş verilebilir: Favoriler, Ana menü, PTT kilidi aç/kapat, Son konuşanlar listesi. Eylem atanmamış basışta tuş kendi işini yapar. Böylece dokunmatik ekranı olmayan telsizlerde de favoriler tuşla açılır; eylemler web panelinden de seçilebilir. Favori (yıldız) düğmesi artık varsayılan olarak yalnız dokunmatik ekranlı cihazlarda görünür. EchoLink: listenin başında uzun açıklama yerine kısa ad ve node numarası yazar. Aynı çağrı işaretiyle başka bir cihaz EchoLink'e girişliyken bağlantı engeli aynen sürer; ancak node'u elle seçtiğinizde dizine hemen yeniden bakılır, diğer cihaz çıkmışsa beklemeden bağlanılır.
