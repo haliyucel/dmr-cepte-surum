@@ -1,11 +1,11 @@
 {
-  "versionCode": 203,
-  "versionName": "5.18.51",
-  "apk": "DMRCepte-5.18.51.apk",
-  "sha256": "13eeb90c99a1c578f86130270ed22d62fe6e91d593fcc1b615720b9854d38423",
+  "versionCode": 204,
+  "versionName": "5.18.52",
+  "apk": "DMRCepte-5.18.52.apk",
+  "sha256": "e1e75b8808bc3e24d0f20a662a762b7e6d534686cf6bb447f0aa53ac5a6ddc4a",
   "boyut": 2874841,
   "notlar": {
-    "tr": "Bilgisayardan (USB ya da Wi-Fi hata ayıklama ile) ayar yedeği alınıp geri yüklenebilir. Parolalar ve anahtarlar yedeğe yalnız \"Bilgisayar aracı yedek parolası\" ile ve şifreli girer; ayarları geri yüklemek de bu parolayı ister. Parola, web panelinin Ayar Yedeği sayfasından konur ya da kaldırılır.",
-    "en": "Settings can now be backed up and restored from a computer (over USB or Wi-Fi debugging). Passwords and keys are included only with the \"Backup password for the PC tool\", encrypted; restoring settings also requires this password. The password is set or removed on the Settings Backup page of the web panel."
+    "tr": "EchoLink artık DMR ağı kurulmadan da çalışır: yalnız EchoLink çağrı işareti ve parolası girilmişse bağlantı servisi açılır ve EchoLink bağlanır. Bu kurulumda ana ekran başlığı EchoLink çağrı işaretini gösterir.",
+    "en": "EchoLink now works without a DMR network: with only the EchoLink callsign and password set, the connection service starts and EchoLink connects. In this setup the main screen header shows the EchoLink callsign."
   }
 }

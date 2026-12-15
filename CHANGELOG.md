@@ -1,5 +1,13 @@
 # DMR Cepte — sürüm geçmişi / release history
 
+## 5.18.52 (204) — 2026-12-16
+
+EchoLink artık DMR ağı kurulmadan da çalışır: yalnız EchoLink çağrı işareti ve parolası girilmişse bağlantı servisi açılır ve EchoLink bağlanır. Bu kurulumda ana ekran başlığı EchoLink çağrı işaretini gösterir.
+
+*English:*
+
+EchoLink now works without a DMR network: with only the EchoLink callsign and password set, the connection service starts and EchoLink connects. In this setup the main screen header shows the EchoLink callsign.
+
 ## 5.18.51 (203) — 2026-12-15
 
 Bilgisayardan (USB ya da Wi-Fi hata ayıklama ile) ayar yedeği alınıp geri yüklenebilir. Parolalar ve anahtarlar yedeğe yalnız "Bilgisayar aracı yedek parolası" ile ve şifreli girer; ayarları geri yüklemek de bu parolayı ister. Parola, web panelinin Ayar Yedeği sayfasından konur ya da kaldırılır.

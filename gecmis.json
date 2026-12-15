@@ -1,6 +1,15 @@
 {
   "surumler": [
     {
+      "versionCode": 204,
+      "versionName": "5.18.52",
+      "tarih": "2026-12-16",
+      "notlar": {
+        "tr": "EchoLink artık DMR ağı kurulmadan da çalışır: yalnız EchoLink çağrı işareti ve parolası girilmişse bağlantı servisi açılır ve EchoLink bağlanır. Bu kurulumda ana ekran başlığı EchoLink çağrı işaretini gösterir.",
+        "en": "EchoLink now works without a DMR network: with only the EchoLink callsign and password set, the connection service starts and EchoLink connects. In this setup the main screen header shows the EchoLink callsign."
+      }
+    },
+    {
       "versionCode": 203,
       "versionName": "5.18.51",
       "tarih": "2026-12-15",
