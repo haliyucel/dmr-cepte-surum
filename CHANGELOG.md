@@ -1,5 +1,13 @@
 # DMR Cepte — sürüm geçmişi / release history
 
+## 5.18.51 (203) — 2026-12-15
+
+Bilgisayardan (USB ya da Wi-Fi hata ayıklama ile) ayar yedeği alınıp geri yüklenebilir. Parolalar ve anahtarlar yedeğe yalnız "Bilgisayar aracı yedek parolası" ile ve şifreli girer; ayarları geri yüklemek de bu parolayı ister. Parola, web panelinin Ayar Yedeği sayfasından konur ya da kaldırılır.
+
+*English:*
+
+Settings can now be backed up and restored from a computer (over USB or Wi-Fi debugging). Passwords and keys are included only with the "Backup password for the PC tool", encrypted; restoring settings also requires this password. The password is set or removed on the Settings Backup page of the web panel.
+
 ## 5.18.50 (202) — 2026-12-14
 
 Tuş atama ekranında (PTT tuşu, PTT kilidi tuşu, dokunmatik kilit tuşu ve tuş eylemleri) yakalama artık geri alınabilir: yakalama sırasında GERİ tuşu iptal eder, basılan tuş kaydedilmeden önce "kaydedilsin mi?" diye sorulur, 15 saniye tuşa basılmazsa yakalama kendiliğinden biter. Böylece yanlışlıkla basılan bir tuş PTT tuşu olarak kaydedilmez.

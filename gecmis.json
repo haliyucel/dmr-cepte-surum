@@ -1,6 +1,15 @@
 {
   "surumler": [
     {
+      "versionCode": 203,
+      "versionName": "5.18.51",
+      "tarih": "2026-12-15",
+      "notlar": {
+        "tr": "Bilgisayardan (USB ya da Wi-Fi hata ayıklama ile) ayar yedeği alınıp geri yüklenebilir. Parolalar ve anahtarlar yedeğe yalnız \"Bilgisayar aracı yedek parolası\" ile ve şifreli girer; ayarları geri yüklemek de bu parolayı ister. Parola, web panelinin Ayar Yedeği sayfasından konur ya da kaldırılır.",
+        "en": "Settings can now be backed up and restored from a computer (over USB or Wi-Fi debugging). Passwords and keys are included only with the \"Backup password for the PC tool\", encrypted; restoring settings also requires this password. The password is set or removed on the Settings Backup page of the web panel."
+      }
+    },
+    {
       "versionCode": 202,
       "versionName": "5.18.50",
       "tarih": "2026-12-14",
