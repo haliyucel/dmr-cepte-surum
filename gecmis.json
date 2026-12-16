@@ -1,6 +1,15 @@
 {
   "surumler": [
     {
+      "versionCode": 206,
+      "versionName": "5.18.54",
+      "tarih": "2026-12-16",
+      "notlar": {
+        "tr": "Yayın yaparken (PTT basılıyken) konuşma ekranındaki listenin en üstünde sarı bir satır çıkar: çağrı işaretiniz ve yayının gittiği yer (konuşma grubu, EchoLink node'u ya da özel çağrıdaki kişi). PTT bırakılınca satır kalkar.",
+        "en": "While you transmit (PTT held), a yellow row appears at the top of the list on the talk screen showing your callsign and where the transmission is going (talkgroup, EchoLink node or the person in a private call). The row disappears when PTT is released."
+      }
+    },
+    {
       "versionCode": 205,
       "versionName": "5.18.53",
       "tarih": "2026-12-16",

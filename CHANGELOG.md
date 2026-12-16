@@ -1,5 +1,13 @@
 # DMR Cepte — sürüm geçmişi / release history
 
+## 5.18.54 (206) — 2026-12-16
+
+Yayın yaparken (PTT basılıyken) konuşma ekranındaki listenin en üstünde sarı bir satır çıkar: çağrı işaretiniz ve yayının gittiği yer (konuşma grubu, EchoLink node'u ya da özel çağrıdaki kişi). PTT bırakılınca satır kalkar.
+
+*English:*
+
+While you transmit (PTT held), a yellow row appears at the top of the list on the talk screen showing your callsign and where the transmission is going (talkgroup, EchoLink node or the person in a private call). The row disappears when PTT is released.
+
 ## 5.18.53 (205) — 2026-12-16
 
 EchoLink konferansında oda satırı yeniden odadaki kişi sayısını ve odanın tanıtım yazısını gösterir; konuşan istasyon yine listenin en üstünde sarı görünür. Küçük dokunmatik ekranlı telsizlerde uygulama telefon görünümü yerine telsiz görünümüyle açılır.
