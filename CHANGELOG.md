@@ -1,5 +1,13 @@
 # DMR Cepte — sürüm geçmişi / release history
 
+## 5.18.53 (205) — 2026-12-16
+
+EchoLink konferansında oda satırı yeniden odadaki kişi sayısını ve odanın tanıtım yazısını gösterir; konuşan istasyon yine listenin en üstünde sarı görünür. Küçük dokunmatik ekranlı telsizlerde uygulama telefon görünümü yerine telsiz görünümüyle açılır.
+
+*English:*
+
+In EchoLink conferences the room row again shows the number of connected stations and the room's description, and the talking station is shown in yellow at the top of the list again. On small touch-screen radios the app now opens with the radio layout instead of the phone layout.
+
 ## 5.18.52 (204) — 2026-12-16
 
 EchoLink artık DMR ağı kurulmadan da çalışır: yalnız EchoLink çağrı işareti ve parolası girilmişse bağlantı servisi açılır ve EchoLink bağlanır. Bu kurulumda ana ekran başlığı EchoLink çağrı işaretini gösterir.

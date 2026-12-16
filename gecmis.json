@@ -1,6 +1,15 @@
 {
   "surumler": [
     {
+      "versionCode": 205,
+      "versionName": "5.18.53",
+      "tarih": "2026-12-16",
+      "notlar": {
+        "tr": "EchoLink konferansında oda satırı yeniden odadaki kişi sayısını ve odanın tanıtım yazısını gösterir; konuşan istasyon yine listenin en üstünde sarı görünür. Küçük dokunmatik ekranlı telsizlerde uygulama telefon görünümü yerine telsiz görünümüyle açılır.",
+        "en": "In EchoLink conferences the room row again shows the number of connected stations and the room's description, and the talking station is shown in yellow at the top of the list again. On small touch-screen radios the app now opens with the radio layout instead of the phone layout."
+      }
+    },
+    {
       "versionCode": 204,
       "versionName": "5.18.52",
       "tarih": "2026-12-16",

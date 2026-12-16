@@ -1,11 +1,11 @@
 {
-  "versionCode": 204,
-  "versionName": "5.18.52",
-  "apk": "DMRCepte-5.18.52.apk",
-  "sha256": "e1e75b8808bc3e24d0f20a662a762b7e6d534686cf6bb447f0aa53ac5a6ddc4a",
+  "versionCode": 205,
+  "versionName": "5.18.53",
+  "apk": "DMRCepte-5.18.53.apk",
+  "sha256": "68d395938f218b055152b879bebe8947ef8dc2208ed73252a2e0c49efcd4fd3c",
   "boyut": 2874841,
   "notlar": {
-    "tr": "EchoLink artık DMR ağı kurulmadan da çalışır: yalnız EchoLink çağrı işareti ve parolası girilmişse bağlantı servisi açılır ve EchoLink bağlanır. Bu kurulumda ana ekran başlığı EchoLink çağrı işaretini gösterir.",
-    "en": "EchoLink now works without a DMR network: with only the EchoLink callsign and password set, the connection service starts and EchoLink connects. In this setup the main screen header shows the EchoLink callsign."
+    "tr": "EchoLink konferansında oda satırı yeniden odadaki kişi sayısını ve odanın tanıtım yazısını gösterir; konuşan istasyon yine listenin en üstünde sarı görünür. Küçük dokunmatik ekranlı telsizlerde uygulama telefon görünümü yerine telsiz görünümüyle açılır.",
+    "en": "In EchoLink conferences the room row again shows the number of connected stations and the room's description, and the talking station is shown in yellow at the top of the list again. On small touch-screen radios the app now opens with the radio layout instead of the phone layout."
   }
 }
