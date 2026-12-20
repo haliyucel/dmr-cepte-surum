@@ -1,11 +1,11 @@
 {
-  "versionCode": 206,
-  "versionName": "5.18.54",
-  "apk": "DMRCepte-5.18.54.apk",
-  "sha256": "186dbb8b590791513b1a2013537c9fad18bf6ba1ecacba2bba7759eb6e340147",
-  "boyut": 2874841,
+  "versionCode": 209,
+  "versionName": "5.18.57",
+  "apk": "DMRCepte-5.18.57.apk",
+  "sha256": "b5974877866012dc11c303eedafcff275079a17ef74147e6f0d85930416e2a61",
+  "boyut": 2883033,
   "notlar": {
-    "tr": "Yayın yaparken (PTT basılıyken) konuşma ekranındaki listenin en üstünde sarı bir satır çıkar: çağrı işaretiniz ve yayının gittiği yer (konuşma grubu, EchoLink node'u ya da özel çağrıdaki kişi). PTT bırakılınca satır kalkar.",
-    "en": "While you transmit (PTT held), a yellow row appears at the top of the list on the talk screen showing your callsign and where the transmission is going (talkgroup, EchoLink node or the person in a private call). The row disappears when PTT is released."
+    "tr": "Ses çözücü eklentisi güncellendi. Eklentinin yeni sürümleri artık uygulama güncellemesini beklemeden gelir: uygulama sürüm deposundaki imzalı bir bildirimi okur, eklentiyi aynı adreslerden indirir ve yalnız özeti tutarsa kurar; yeni eklenti uygulamanın bir sonraki açılışında devreye girer. Bilgisayar aracı artık telsiz ayarlarını okuyup yazabilir ve ses çözücüyü kurabilir. Gizlilik politikasına bu bildirim eklendi.",
+    "en": "The vocoder plugin has been updated. New plugin versions now arrive without waiting for an app update: the app reads a signed notice from the release repository, downloads the plugin from the same addresses and installs it only if its checksum matches; the new plugin takes effect the next time the app starts. The computer tool can now read and write radio settings and install the vocoder. The privacy policy now describes this notice."
   }
 }

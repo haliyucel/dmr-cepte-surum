@@ -1,5 +1,13 @@
 # DMR Cepte — sürüm geçmişi / release history
 
+## 5.18.57 (209) — 2026-12-20
+
+Ses çözücü eklentisi güncellendi. Eklentinin yeni sürümleri artık uygulama güncellemesini beklemeden gelir: uygulama sürüm deposundaki imzalı bir bildirimi okur, eklentiyi aynı adreslerden indirir ve yalnız özeti tutarsa kurar; yeni eklenti uygulamanın bir sonraki açılışında devreye girer. Bilgisayar aracı artık telsiz ayarlarını okuyup yazabilir ve ses çözücüyü kurabilir. Gizlilik politikasına bu bildirim eklendi.
+
+*English:*
+
+The vocoder plugin has been updated. New plugin versions now arrive without waiting for an app update: the app reads a signed notice from the release repository, downloads the plugin from the same addresses and installs it only if its checksum matches; the new plugin takes effect the next time the app starts. The computer tool can now read and write radio settings and install the vocoder. The privacy policy now describes this notice.
+
 ## 5.18.54 (206) — 2026-12-16
 
 Yayın yaparken (PTT basılıyken) konuşma ekranındaki listenin en üstünde sarı bir satır çıkar: çağrı işaretiniz ve yayının gittiği yer (konuşma grubu, EchoLink node'u ya da özel çağrıdaki kişi). PTT bırakılınca satır kalkar.
