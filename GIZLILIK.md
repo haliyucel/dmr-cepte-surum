@@ -1,6 +1,6 @@
 # DMR Cepte — Gizlilik Politikası
 
-**Son güncelleme:** 12 Aralık 2026 (sürüm 5.18.43)
+**Son güncelleme:** 20 Aralık 2026 (sürüm 5.18.57)
 **Geliştirici:** TA6HY — Hasan Ali YÜCEL
 **İletişim:** haliyucel@gmail.com
 **Lisans:** Ücretsiz kullanım, tüm hakları saklıdır (5.17.1'den itibaren; üçüncü taraf bileşenler kendi lisanslarına tabidir)
@@ -36,7 +36,7 @@ Uygulamayı kaldırdığınızda silinirler.
 | Sohbet geçmişi, sohbet anahtarı ve çağrı işareti–anahtar bağları | Sohbet için (§2.3). Gizli anahtar cihazdan çıkmaz, yedeğe de girmez |
 | Ses kayıtları (ses kaydını açtıysanız) | Duyulan çağrıları ve kendi yayınınızı sonra dinlemek için; seçtiğiniz günden sonra silinir |
 | Bağlantı günlüğü ve çökme kaydı (`last_crash.txt`) | Bir arıza olduğunda nedenini görebilmek için |
-| Ses çözücü eklentisi ve MD-380 firmware'i (onayınızla indirilir; kurulu eklentinin yeni sürümü, uygulama güncellenince aynı adreslerden kendiliğinden iner) | Telsiz sesini çözmek için |
+| Ses çözücü eklentisi ve MD-380 firmware'i (onayınızla indirilir; kurulu eklentinin yeni sürümü, uygulama güncellenince ya da imzalı ses çözücü bildirimiyle aynı adreslerden kendiliğinden iner) | Telsiz sesini çözmek için |
 
 Parolalar Android'in uygulamaya özel ayar deposunda tutulur ve yalnız ait oldukları
 ağa giriş için kullanılır; **geliştiriciye ya da üçüncü bir tarafa gönderilmez.**
@@ -108,6 +108,10 @@ için kullanımı da durdurabilir; bu liste dosyada yalnız özet (hash) olarak 
 cihazda yapılır. Bu denetimde cihazdan veri gönderilmez. Aynı dosya kullanım bildiriminin adresini de
 taşır (§2.4). 5.18.22'den beri uygulama bu engel listesini (yalnız özetler) geliştiricinin Google Apps Script
 adresinden de saatte bir okur; bu okumada da cihazdan veri gönderilmez (Google, her sunucu gibi IP adresini görür).
+
+**Ses çözücü bildirimi (5.18.57'den beri):** Uygulama aynı depodan imzalı bir ses çözücü bildirimini (`eklenti.json`)
+de 6 saatte bir okur. Eklentinin yeni sürümü bu dosyayla, uygulama güncellenmeden duyurulur; uygulama onu yine aynı
+adreslerden indirir ve yalnız özeti (SHA-256) dosyadakiyle aynıysa kurar. Bu okumada da cihazdan veri gönderilmez.
 
 ### 2.3 Sohbet (Nostr röleleri)
 
@@ -295,7 +299,7 @@ Soru veya talepleriniz için: **haliyucel@gmail.com**
 
 # DMR Cepte — Privacy Policy (English)
 
-**Last updated:** 12 December 2026 (version 5.18.43)
+**Last updated:** 20 December 2026 (version 5.18.57)
 **Developer:** TA6HY — Hasan Ali YÜCEL · haliyucel@gmail.com
 **License:** Free to use, all rights reserved (from version 5.17.1; third-party components keep their own licenses)
 
@@ -320,7 +324,7 @@ never leaves the device and is not included in backups) and callsign–key bindi
 recording (deleted after the number of days you choose); the connection log and
 `last_crash.txt`; the vocoder plugin and MD-380 firmware, downloaded with your consent
 (a newer version of an installed plugin is downloaded automatically from the same addresses
-after an app update).
+after an app update or a signed plugin notice).
 Passwords are only used to log in to their own network and are **never sent to the
 developer or any third party**. Everything is removed when you uninstall the app.
 
@@ -405,6 +409,11 @@ device. No data is sent from the device for this check. The same file also carri
 usage report (see "Sent to the developer"). Since 5.18.22 the app also reads this block list (hashes only) once an
 hour from the developer's Google Apps Script address; no data is sent from the device for this either (Google, like
 any server, sees the IP address).
+
+**Vocoder plugin notice (since 5.18.57):** the app also reads a signed vocoder plugin notice (`eklenti.json`) from
+the same repository every 6 hours. A newer plugin version is announced with this file without an app update; the
+app still downloads it from the same addresses and installs it only if its SHA-256 matches the file. No data is
+sent from the device for this either.
 
 ## Chat (Nostr relays)
 
