@@ -1,9 +1,9 @@
 {
   "paket": "com.dmrcepte.ceviri",
-  "versionCode": 1,
-  "versionName": "1.0",
+  "versionCode": 2,
+  "versionName": "1.1",
   "apk": "DMRCepte-Ceviri.apk",
-  "sha256": "6934c5a0f3014a3ec0a2c660d617ffc2826fed6c7bde3d594f4e03351fce823f",
+  "sha256": "55707f17322fbfaff9106f6763d2826cf2aba3f49ab3000ed8142418b316c22a",
   "boyut": 7864461,
   "gerekli": {
     "tr": "64 bit telefon; canli altyazi icin DMR Cepte 5.18.18 ve Android 13+",
