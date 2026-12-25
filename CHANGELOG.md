@@ -1,5 +1,13 @@
 # DMR Cepte — sürüm geçmişi / release history
 
+## 5.18.61 (213) — 2026-12-25
+
+Canlı altyazıda konuşulan dil artık çağrı işaretinden değil, konuşmanın kendisinden anlaşılıyor (Android 14 ve üstü): örneğin TG 91'de İngilizce konuşan yabancı bir istasyon da doğru çevrilir. O dilin konuşma paketi eksikse telefon destekliyorsa kendiliğinden iner, desteklemiyorsa altyazı alanında yazar. Art arda gelen konuşmalarda ikincisinin altyazısının bazen hiç çıkmaması düzeldi. Çeviri eklentisinin yeni sürümü (1.1), Konuşma ekranından çıkarken olabilen bir çökmeyi giderir; Telsiz Ayarları'ndaki eklenti düğmesinden güncelleyebilirsiniz. Rehberde boş ad ya da şehir için "null" yazması düzeldi. Web panelinin PIN'i daha güvenli üretiliyor. Uygulama yaklaşık dörtte bir küçüldü. Gizlilik politikasında konuşulan dilin telefonun içinde nasıl anlaşıldığı güncellendi.
+
+*English:*
+
+Live subtitles now work out the spoken language from the speech itself instead of the callsign (Android 14 and later): a foreign station speaking English on TG 91, for example, is now translated correctly. If the speech pack for that language is missing, it is downloaded automatically when the phone supports it; otherwise the subtitle area says so. Fixed: when calls followed each other closely, the second one sometimes got no subtitles at all. The new translation add-on (1.1) fixes a crash that could happen when leaving the Talk screen; you can update it with the add-on button in Radio Settings. Fixed: contacts showed "null" for an empty name or city. The web panel PIN is now generated more securely. The app is about a quarter smaller. The privacy policy now describes how the spoken language is worked out inside the phone.
+
 ## 5.18.57 (209) — 2026-12-20
 
 Ses çözücü eklentisi güncellendi. Eklentinin yeni sürümleri artık uygulama güncellemesini beklemeden gelir: uygulama sürüm deposundaki imzalı bir bildirimi okur, eklentiyi aynı adreslerden indirir ve yalnız özeti tutarsa kurar; yeni eklenti uygulamanın bir sonraki açılışında devreye girer. Bilgisayar aracı artık telsiz ayarlarını okuyup yazabilir ve ses çözücüyü kurabilir. Gizlilik politikasına bu bildirim eklendi.
