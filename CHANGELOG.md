@@ -1,5 +1,13 @@
 # DMR Cepte — sürüm geçmişi / release history
 
+## 5.18.62 (214) — 2026-12-26
+
+Canlı altyazı (Android 14 ve üstü): ekrana çıkmış yazı konuşma biterken bazen siliniyordu; artık kalıyor ve çevriliyor. Telefonun tanımadığı bir dilde konuşulunca çıkan anlamsız yazılar büyük ölçüde önlendi; Filipince konuşmalarda bunun yerine konuşma paketinin telefonda olmadığı yazıyor. Kanalın ve istasyonun dili artık konuşma bitince, yalnız sonuç kesinse hatırlanıyor.
+
+*English:*
+
+Live subtitles (Android 14 and later): text already on screen was sometimes erased as a transmission ended; it now stays and is translated. Nonsense text when someone speaks a language the phone does not know is largely prevented; for Filipino the subtitle area now says the speech pack is not on this phone. The language of a channel or station is now remembered only after the transmission ends, and only when the result is certain.
+
 ## 5.18.61 (213) — 2026-12-25
 
 Canlı altyazıda konuşulan dil artık çağrı işaretinden değil, konuşmanın kendisinden anlaşılıyor (Android 14 ve üstü): örneğin TG 91'de İngilizce konuşan yabancı bir istasyon da doğru çevrilir. O dilin konuşma paketi eksikse telefon destekliyorsa kendiliğinden iner, desteklemiyorsa altyazı alanında yazar. Art arda gelen konuşmalarda ikincisinin altyazısının bazen hiç çıkmaması düzeldi. Çeviri eklentisinin yeni sürümü (1.1), Konuşma ekranından çıkarken olabilen bir çökmeyi giderir; Telsiz Ayarları'ndaki eklenti düğmesinden güncelleyebilirsiniz. Rehberde boş ad ya da şehir için "null" yazması düzeldi. Web panelinin PIN'i daha güvenli üretiliyor. Uygulama yaklaşık dörtte bir küçüldü. Gizlilik politikasında konuşulan dilin telefonun içinde nasıl anlaşıldığı güncellendi.
