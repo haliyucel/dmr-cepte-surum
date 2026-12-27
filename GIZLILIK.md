@@ -1,6 +1,6 @@
 # DMR Cepte — Gizlilik Politikası
 
-**Son güncelleme:** 25 Aralık 2026 (sürüm 5.18.61)
+**Son güncelleme:** 28 Aralık 2026 (sürüm 5.18.63)
 **Geliştirici:** TA6HY — Hasan Ali YÜCEL
 **İletişim:** haliyucel@gmail.com
 **Lisans:** Ücretsiz kullanım, tüm hakları saklıdır (5.17.1'den itibaren; üçüncü taraf bileşenler kendi lisanslarına tabidir)
@@ -35,6 +35,7 @@ Uygulamayı kaldırdığınızda silinirler.
 | Rehberim (ad, çağrı işareti, telefon, e-posta, ID'ler) | Kişi seçerek mesaj ya da acil durum SMS'i göndermek için |
 | Sohbet geçmişi, sohbet anahtarı ve çağrı işareti–anahtar bağları | Sohbet için (§2.3). Gizli anahtar cihazdan çıkmaz, yedeğe de girmez |
 | Ses kayıtları (ses kaydını açtıysanız) | Duyulan çağrıları ve kendi yayınınızı sonra dinlemek için; seçtiğiniz günden sonra silinir |
+| Seçtiğiniz Bluetooth PTT düğmesinin adı ve adresi | Düğmeye yeniden bağlanmak için; hiçbir yere gönderilmez, yedeğe de girmez |
 | Bağlantı günlüğü ve çökme kaydı (`last_crash.txt`) | Bir arıza olduğunda nedenini görebilmek için |
 | Ses çözücü eklentisi ve MD-380 firmware'i (onayınızla indirilir; kurulu eklentinin yeni sürümü, uygulama güncellenince ya da imzalı ses çözücü bildirimiyle aynı adreslerden kendiliğinden iner) | Telsiz sesini çözmek için |
 
@@ -143,7 +144,8 @@ adresine tek bir ileti olarak gider. Web3Forms geliştiriciye ait değildir.
   sorulmaz; içerik değişince bir kez daha sorulur. Telsiz Ayarları'ndaki düğmeyle de
   gönderilebilir. Giden: çağrı işareti, DMR ID, ağlardaki cihaz kimlikleri ve bağlantı
   durumları, marka/model ve yazılım sürümü, ekran, bellek, dil, arka plan/izin/ses
-  ayarları, LED ve tuş bilgisi, üreticinin sistem uygulamaları, son 5 çağrının ölçümleri
+  ayarları, LED ve tuş bilgisi (Bluetooth PTT düğmesi seçtiyseniz türü ve durumu; adı ve
+  adresi gitmez), üreticinin sistem uygulamaları, son 5 çağrının ölçümleri
   (konuşan ve TG yazılmaz), bağlantı günlüğünün son 8 hata satırı (başka istasyonların
   çağrı işareti ya da sunucu adresi geçebilir), son çökmenin ilk 12 satırı. Gitmeyen:
   konum, rehber, ses kayıtları, parolalar, yüklediğiniz uygulamalar.
@@ -242,6 +244,7 @@ sunucusu açabilir (8080 portu).
 | Bildirimler, tam ekran bildirim | Bağlantı durumu, gelen çağrıda ekranı açmak ve acil durum geri sayımı için. |
 | Açılışta başlat | "Telsiz açılınca başlat" ayarını açtıysanız. |
 | Uygulama yükleme | Uygulama içi güncelleme ve (siz isterseniz) çeviri eklentisini kurmak için (indirilen APK'nın özeti ve imzası denetlenir). |
+| Bluetooth / Yakındaki cihazlar (`BLUETOOTH_CONNECT`, `BLUETOOTH_SCAN`; Android 11 ve öncesinde `BLUETOOTH`, `BLUETOOTH_ADMIN`) | Yalnız Telsiz Ayarları'nda Bluetooth PTT düğmesi ararsanız ya da seçerseniz kullanılır (5.18.63). Bulunan cihazlar yalnız ekranda listelenir; kaydedilmez, hiçbir yere gönderilmez ve konum çıkarmak için kullanılmaz. Android 6–11 bu aramayı konum iznine bağlar. |
 | Titreşim, ses ayarları | Uyarı ve ses seviyesi için. |
 
 ---
@@ -300,7 +303,7 @@ Soru veya talepleriniz için: **haliyucel@gmail.com**
 
 # DMR Cepte — Privacy Policy (English)
 
-**Last updated:** 25 December 2026 (version 5.18.61)
+**Last updated:** 28 December 2026 (version 5.18.63)
 **Developer:** TA6HY — Hasan Ali YÜCEL · haliyucel@gmail.com
 **License:** Free to use, all rights reserved (from version 5.17.1; third-party components keep their own licenses)
 
@@ -322,7 +325,9 @@ FreeDMR and TGIF, your BrandMeister API key and TGIF Static TG API token; EchoLi
 fixed or last known location; call history, APRS messages and DMR SMS; your contacts
 list (name, callsign, phone, e-mail, IDs); chat history, the chat key (the private key
 never leaves the device and is not included in backups) and callsign–key bindings; voice recordings if you enable
-recording (deleted after the number of days you choose); the connection log and
+recording (deleted after the number of days you choose); the name and address of the
+Bluetooth PTT button you chose (never sent anywhere, not included in backups); the
+connection log and
 `last_crash.txt`; the vocoder plugin and MD-380 firmware, downloaded with your consent
 (a newer version of an installed plugin is downloaded automatically from the same addresses
 after an app update or a signed plugin notice).
@@ -336,6 +341,13 @@ location goes; there you can choose not to use location at all. Later, in Radio 
 you can turn location off completely, enter a fixed position or turn on sending the exact
 location to networks (off by default: about 1 km). This policy can also be read inside
 the app (the developer and version entry at the bottom of the menu > Privacy policy).
+
+### Bluetooth PTT button (since 5.18.63)
+
+The Bluetooth / "Nearby devices" permission is used only if you search for or choose a
+Bluetooth PTT button in Radio Settings. Devices found by the search are only listed on the
+screen; they are not stored, not sent anywhere and not used to derive your location.
+Android 6–11 requires the location permission for this search.
 
 ## Sent to amateur radio networks
 
@@ -438,7 +450,8 @@ the developer; Web3Forms does not belong to the developer.
 - **Device report:** asked once on the Talk screen (never again after "No"; asked once more
   if its content changes), or sent with the button in Radio Settings. Sent: callsign, DMR
   ID, device IDs and connection states on each network, brand/model and software version,
-  screen, memory, language, background/permission/audio settings, LED and key info,
+  screen, memory, language, background/permission/audio settings, LED and key info (if you
+  chose a Bluetooth PTT button, its type and state, not its name or address),
   manufacturer system apps, measurements of the last 5 calls (without who spoke or the TG),
   the last 8 error lines of the connection log (may include other stations' callsigns or
   server addresses) and the first 12 lines of the last crash. Not sent: location, contacts,
