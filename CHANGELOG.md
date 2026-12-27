@@ -1,5 +1,13 @@
 # DMR Cepte — sürüm geçmişi / release history
 
+## 5.18.63 (215) — 2026-12-28
+
+Kanal düğmesi ya da kanal tuşları olan telsizlerde düğme artık Konuşma ekranında önceki veya sonraki TG'ye geçiriyor; yön ters gelirse PTT Tuş Ayarları'ndan çevrilir. Tuş eylemlerine "Önceki TG" ve "Sonraki TG" eklendi. Ayrı satılan Bluetooth PTT düğmeleri ve PTT düğmeli Bluetooth mikrofonlar için yeni ekran: Telsiz Ayarları → Bluetooth PTT düğmesi. Düğme orada aranır, seçilir ve yayın yapmadan denenir. Bu destek yenidir ve henüz gerçek bir düğmeyle denenmedi; düğmeniz tanınmazsa ekranda görünen veriyi bildirin. Başka telsizlerin PTT tuşları için 24 yeni tanım eklendi. "Dış PTT komutları" ayarı artık Konuşma ekranı kapatılıp açılmadan geçerli oluyor. Dikey ekranlı, dokunmatiği olmayan telsizlerde ekran ölçeği düzeltildi. Arka plandaki uygulamaları kapatan bazı telefonlara, üreticinin pil ve otomatik başlatma sayfasını açan düğme eklendi. Bluetooth izni yalnız PTT düğmesi ararsanız ya da seçerseniz kullanılır; gizlilik politikası güncellendi.
+
+*English:*
+
+On radios with a channel knob or channel keys, the knob now moves to the previous or next TG on the Talk screen; if the direction is wrong, reverse it in PTT Key Settings. Key actions now include "Previous TG" and "Next TG". A new screen supports separate Bluetooth PTT buttons and Bluetooth microphones with a PTT button: Radio Settings → Bluetooth PTT button. There you search for the button, choose it and test it without transmitting. This support is new and has not yet been tried with a real button; if yours is not recognised, please report the data shown on the screen. 24 new definitions were added for the PTT keys of other radios. The "External PTT commands" setting now takes effect without closing and reopening the Talk screen. The display scale was corrected on radios with an upright screen and no touch. Some phones that close background apps now get a button that opens the manufacturer's battery and auto-start page. The Bluetooth permission is used only if you search for or choose a PTT button; the privacy policy has been updated.
+
 ## 5.18.62 (214) — 2026-12-26
 
 Canlı altyazı (Android 14 ve üstü): ekrana çıkmış yazı konuşma biterken bazen siliniyordu; artık kalıyor ve çevriliyor. Telefonun tanımadığı bir dilde konuşulunca çıkan anlamsız yazılar büyük ölçüde önlendi; Filipince konuşmalarda bunun yerine konuşma paketinin telefonda olmadığı yazıyor. Kanalın ve istasyonun dili artık konuşma bitince, yalnız sonuç kesinse hatırlanıyor.
