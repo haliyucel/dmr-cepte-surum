@@ -1,6 +1,15 @@
 {
   "surumler": [
     {
+      "versionCode": 216,
+      "versionName": "5.18.64",
+      "tarih": "2027-01-02",
+      "notlar": {
+        "tr": "EchoLink'i kapatınca çağrı işaretiniz artık birkaç saniyede EchoLink listesinden de çıkıyor; kapattığınız hâlde başka cihazda \"açık\" görünmesi düzeltildi. EchoLink son açtığınız cihazda çalışıyor: uygulamayı EchoLink'te açınca, EchoLink'e geçince ya da node seçince oradan bağlanır, öteki cihaz en geç 5 dakikada kendi bağlantısını kapatır (onda da bu sürüm olmalı). EchoLink için yakın sunucu kendiliğinden seçiliyor, gecikme azalıyor. EchoLink'te size yazılan mesajlar Gelen Mesajlar'da görünüyor. EchoLink'te karşı taraf konuşurken PTT'ye basılırsa yayına geçilmiyor, \"Karşı taraf konuşuyor, bekleyin\" yazıyor. Bu iki özellik yeni; sorun görürseniz bildirin. Gelen Mesajlar'da okunmamış mesajlar renkli, açılınca eski rengine dönüyor; web paneline \"Tümünü okundu işaretle\" eklendi. PTT'yi bırakıp hemen yeniden basınca yayının açık kalabilmesi düzeltildi. Gizlilik politikası güncellendi.",
+        "en": "When you close EchoLink, your callsign now also leaves the EchoLink list within a few seconds; it could still appear as open on another device after you had closed it. EchoLink now runs on the device you opened last: opening the app on EchoLink, switching to EchoLink or choosing a node connects from there, and the other device closes its own connection within 5 minutes (it needs this version too). A nearby server is chosen automatically for EchoLink, which reduces the delay. Text sent to you on EchoLink appears in Incoming Messages. If you press PTT on EchoLink while the other side is talking, the app does not transmit and shows \"The other side is talking, please wait\". These two features are new; please report any problem. Unread messages in Incoming Messages are coloured and return to the normal colour once opened; the web panel has a new \"Mark all as read\" button. Transmission could stay open if PTT was pressed again right after releasing it; this is fixed. The privacy policy has been updated."
+      }
+    },
+    {
       "versionCode": 215,
       "versionName": "5.18.63",
       "tarih": "2026-12-28",
