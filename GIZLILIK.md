@@ -1,6 +1,6 @@
 # DMR Cepte — Gizlilik Politikası
 
-**Son güncelleme:** 28 Aralık 2026 (sürüm 5.18.63)
+**Son güncelleme:** 1 Ocak 2027 (sürüm 5.18.64)
 **Geliştirici:** TA6HY — Hasan Ali YÜCEL
 **İletişim:** haliyucel@gmail.com
 **Lisans:** Ücretsiz kullanım, tüm hakları saklıdır (5.17.1'den itibaren; üçüncü taraf bileşenler kendi lisanslarına tabidir)
@@ -31,7 +31,7 @@ Uygulamayı kaldırdığınızda silinirler.
 | BrandMeister, ADN, FreeDMR ve TGIF hotspot kimlikleri ve parolaları, BrandMeister API anahtarı, TGIF statik TG API anahtarı | Bu ağlara bağlanmak ve statik grupları yönetmek için |
 | EchoLink çağrı işareti, adı ve parolası; girdiyseniz EchoLink proxy adresi ve parolası | EchoLink ağına giriş için |
 | Sabit konum ya da son GPS konumu | APRS konum bildirimi, DMR ağlarındaki cihaz kaydı (varsayılan olarak yaklaşık 1 km'ye yuvarlanmış), yer adı ve hava durumu için |
-| Çağrı geçmişi, gelen ve giden APRS mesajları, DMR SMS'leri | Listeler ve mesaj kutusu için |
+| Çağrı geçmişi, gelen ve giden APRS mesajları, DMR SMS'leri, EchoLink'te size gelen yazılar (5.18.64) | Listeler ve mesaj kutusu için |
 | Rehberim (ad, çağrı işareti, telefon, e-posta, ID'ler) | Kişi seçerek mesaj ya da acil durum SMS'i göndermek için |
 | Sohbet geçmişi, sohbet anahtarı ve çağrı işareti–anahtar bağları | Sohbet için (§2.3). Gizli anahtar cihazdan çıkmaz, yedeğe de girmez |
 | Ses kayıtları (ses kaydını açtıysanız) | Duyulan çağrıları ve kendi yayınınızı sonra dinlemek için; seçtiğiniz günden sonra silinir |
@@ -303,7 +303,7 @@ Soru veya talepleriniz için: **haliyucel@gmail.com**
 
 # DMR Cepte — Privacy Policy (English)
 
-**Last updated:** 28 December 2026 (version 5.18.63)
+**Last updated:** 1 January 2027 (version 5.18.64)
 **Developer:** TA6HY — Hasan Ali YÜCEL · haliyucel@gmail.com
 **License:** Free to use, all rights reserved (from version 5.17.1; third-party components keep their own licenses)
 
@@ -322,7 +322,7 @@ network servers, chat relays and a few public services, each listed below.
 Your callsign, DMR ID and NXDN ID; hotspot IDs and passwords for BrandMeister, ADN,
 FreeDMR and TGIF, your BrandMeister API key and TGIF Static TG API token; EchoLink callsign, name and password
 (and the EchoLink proxy address and password, if you enter them);
-fixed or last known location; call history, APRS messages and DMR SMS; your contacts
+fixed or last known location; call history, APRS messages, DMR SMS and text received over EchoLink (since 5.18.64); your contacts
 list (name, callsign, phone, e-mail, IDs); chat history, the chat key (the private key
 never leaves the device and is not included in backups) and callsign–key bindings; voice recordings if you enable
 recording (deleted after the number of days you choose); the name and address of the
