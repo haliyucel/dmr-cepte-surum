@@ -1,5 +1,13 @@
 # DMR Cepte — sürüm geçmişi / release history
 
+## 5.18.65 (217) — 2027-01-02
+
+EchoLink ayarlarına "TG değişince" seçimi eklendi. EchoLink bağlıyken TG'ler arasında gezinip başka bir kayıtlı node'un üzerinde 2,5 saniye durunca bağlantı o node'a geçiyordu; bunu istemiyorsanız "Bağlı kalsın, node değişmesin"i seçin. "Kesilsin" seçilirse başka TG'ye geçince EchoLink birkaç saniyede kapanır, EchoLink'e dönünce yeniden bağlanır. İlk ayar değişmedi: "Bağlı kalsın". EchoLink'in sesi her durumda yalnız EchoLink seçiliyken duyulur. Ayar web panelinde de var; yenidir, sorun görürseniz bildirin. Küçük ekranlı telsizlerde seçim pencerelerinde seçili satır artık tam görünüyor.
+
+*English:*
+
+EchoLink settings have a new choice, "When the TG changes". While you stepped through TGs with EchoLink connected, stopping for 2.5 seconds on another saved node moved the connection to that node; if you do not want this, choose "Stay connected, keep the node". With "Disconnect", EchoLink closes a few seconds after you move to another TG and reconnects when you return to EchoLink. The initial setting has not changed: "Stay connected". EchoLink audio is always heard only while EchoLink is selected. The setting is also in the web panel; it is new, so please report any problem. On radios with a small screen, the selected row in choice windows is now fully visible.
+
 ## 5.18.64 (216) — 2027-01-02
 
 EchoLink'i kapatınca çağrı işaretiniz artık birkaç saniyede EchoLink listesinden de çıkıyor; kapattığınız hâlde başka cihazda "açık" görünmesi düzeltildi. EchoLink son açtığınız cihazda çalışıyor: uygulamayı EchoLink'te açınca, EchoLink'e geçince ya da node seçince oradan bağlanır, öteki cihaz en geç 5 dakikada kendi bağlantısını kapatır (onda da bu sürüm olmalı). EchoLink için yakın sunucu kendiliğinden seçiliyor, gecikme azalıyor. EchoLink'te size yazılan mesajlar Gelen Mesajlar'da görünüyor. EchoLink'te karşı taraf konuşurken PTT'ye basılırsa yayına geçilmiyor, "Karşı taraf konuşuyor, bekleyin" yazıyor. Bu iki özellik yeni; sorun görürseniz bildirin. Gelen Mesajlar'da okunmamış mesajlar renkli, açılınca eski rengine dönüyor; web paneline "Tümünü okundu işaretle" eklendi. PTT'yi bırakıp hemen yeniden basınca yayının açık kalabilmesi düzeltildi. Gizlilik politikası güncellendi.

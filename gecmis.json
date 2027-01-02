@@ -1,6 +1,15 @@
 {
   "surumler": [
     {
+      "versionCode": 217,
+      "versionName": "5.18.65",
+      "tarih": "2027-01-02",
+      "notlar": {
+        "tr": "EchoLink ayarlarına \"TG değişince\" seçimi eklendi. EchoLink bağlıyken TG'ler arasında gezinip başka bir kayıtlı node'un üzerinde 2,5 saniye durunca bağlantı o node'a geçiyordu; bunu istemiyorsanız \"Bağlı kalsın, node değişmesin\"i seçin. \"Kesilsin\" seçilirse başka TG'ye geçince EchoLink birkaç saniyede kapanır, EchoLink'e dönünce yeniden bağlanır. İlk ayar değişmedi: \"Bağlı kalsın\". EchoLink'in sesi her durumda yalnız EchoLink seçiliyken duyulur. Ayar web panelinde de var; yenidir, sorun görürseniz bildirin. Küçük ekranlı telsizlerde seçim pencerelerinde seçili satır artık tam görünüyor.",
+        "en": "EchoLink settings have a new choice, \"When the TG changes\". While you stepped through TGs with EchoLink connected, stopping for 2.5 seconds on another saved node moved the connection to that node; if you do not want this, choose \"Stay connected, keep the node\". With \"Disconnect\", EchoLink closes a few seconds after you move to another TG and reconnects when you return to EchoLink. The initial setting has not changed: \"Stay connected\". EchoLink audio is always heard only while EchoLink is selected. The setting is also in the web panel; it is new, so please report any problem. On radios with a small screen, the selected row in choice windows is now fully visible."
+      }
+    },
+    {
       "versionCode": 216,
       "versionName": "5.18.64",
       "tarih": "2027-01-02",
